@@ -1,0 +1,1206 @@
+scenes:
+  - id: scene_opening
+    location_id: loc_danchi
+    background: backgrounds/danchimae.jpg
+    bgm: audio/bgm/danchi.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_obachan
+        position: right
+        expression: normal
+    messages:
+      - text: "土曜日の朝。団地の前で、ケンはリュックの肩ひもを少し直した。"
+        voice_character_id: null
+      - text: "今日はCoderDojoの日だ。ノートパソコンは入れた。でも、何を作るかはまだ決まっていない。"
+        voice_character_id: null
+      - text: "「ケンちゃん、今日はまたパソコンの集まりかい？」"
+        voice_character_id: char_obachan
+      - text: "「はい。今日はHTMLを描いてみようかなって」"
+        voice_character_id: char_hero
+      - text: "「へえ、HTML。絵みたいに描くんかい？」"
+        voice_character_id: char_obachan
+      - text: "「たぶん、ホームページの骨組みを書くものです。CSSで見た目を変えて、JavaScriptで動かすって聞きました」"
+        voice_character_id: char_hero
+      - text: "「ふふ。骨組みに服を着せて、ちょっと動かすんやね」"
+        voice_character_id: char_obachan
+      - text: "「そう考えると、少しわかりやすいかも……」"
+        voice_character_id: char_hero
+      - text: "「サイトを作れるとね、自分の考えや好きなものを、遠くの人にも見せられるんだよ」"
+        voice_character_id: char_obachan
+      - text: "「遠くの人にも……」"
+        voice_character_id: char_hero
+      - text: "「お店のお知らせでも、友だちへの案内でも、誰かの困りごとを助ける道具にもなる。そういうもんだよ」"
+        voice_character_id: char_obachan
+      - text: "ケンは、白いページの向こうに小さな看板が立つところを想像した。"
+        voice_character_id: null
+      - text: "「じゃあ、今日はCoderDojoでHTMLを書いてみます」"
+        voice_character_id: char_hero
+      - text: "「行っておいで、ケンちゃん。分からないことに本気になるのが、子どもの強さだよ」"
+        voice_character_id: char_obachan
+    branches:
+      type: choice
+      choices:
+        - label: "第1章へつづく"
+          next_scene: scene_ch1_start
+
+  - id: scene_ch1_start
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    autosave: true
+    autosave_label: "プロローグ後: CoderDojoへ"
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "午後。CoderDojoの教室には、キーボードを打つ音が静かに重なっていた。"
+        voice_character_id: null
+      - text: "ケンはノートパソコンの画面を見つめた。白いページの上で、カーソルだけが点滅している。"
+        voice_character_id: null
+      - text: "「HTML、CSS、JavaScript……名前は聞いたことあるけど」"
+        voice_character_id: char_hero
+      - text: "「大丈夫。今日はひとつずつ進もう、ケン」"
+        voice_character_id: char_yui
+      - text: "「まずこれを試してみ。小さく作って、すぐ確認する。それが今日のコツだよ」"
+        voice_character_id: char_mentor
+    branches:
+      type: choice
+      choices:
+        - label: "第1章を始める"
+          next_scene: scene_ch1_lecture_overview
+
+  - id: scene_ch1_lecture_overview
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「Webページは、だいたい三つの役割に分けて考えるとわかりやすいよ」"
+        voice_character_id: char_mentor
+      - text: "「HTMLは骨組み。見出し、文章、ボタンみたいに、ページに何があるかを書く」"
+        voice_character_id: char_mentor
+      - text: "「CSSは見た目。色、大きさ、余白を変えて、読みやすくする」"
+        voice_character_id: char_mentor
+      - text: "「JavaScriptは動き。クリックしたら反応する、計算する、記録する。そういう部分だね」"
+        voice_character_id: char_mentor
+      - text: "「つまり、HTMLで置いて、CSSで整えて、JavaScriptで動かすんだ」"
+        voice_character_id: char_yui
+      - text: "「（三つとも別の役割……なら、順番に見ればよさそうだ）」"
+        voice_character_id: char_hero
+      - text: "「じゃあ最初はHTML。画面にボタンを置いてみよう」"
+        voice_character_id: char_mentor
+      - text: "「HTMLのheadには、CSSとJavaScriptのファイルを読み込む行も書いておくよ。今日は style.css と script.js につないである」"
+        voice_character_id: char_mentor
+    next_scene: scene_html_lecture
+
+  - id: scene_html_lecture
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    autosave: true
+    autosave_label: "HTML: ボタンを作ろう"
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「HTMLはタグで書くんだ。たとえば見出しなら h1、文章なら p、ボタンなら button」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/html_tags.svg
+      - text: "「タグは、始まりと終わりで中身をはさむことが多い。<button>開始</button> みたいにね」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/html_tags.svg
+      - text: "「headにあるlinkはCSSへ、scriptはJavaScriptへつながる目印だよ。今回はbodyの中だけを直してみよう」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/html_tags.svg
+      - text: "「まずこれを試してみ。今ある見出しの下に、buttonタグを一つ足す」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/html_tags.svg
+      - text: "「ケン、ボタンがPreviewに出れば成功だよ」"
+        voice_character_id: char_yui
+      - text: "「うん……やってみる」"
+        voice_character_id: char_hero
+    next_engine:
+      id: code_lab
+      config:
+        stageId: html_first_button
+        title: "HTML: ボタンを作ろう"
+        mission: "HTMLにbuttonタグを追加しよう。Previewにボタンが表示されれば成功。"
+        files:
+          html: |
+            <!doctype html>
+            <html>
+              <head>
+                <meta charset="utf-8">
+                <title>CoderDojo</title>
+                <link rel="stylesheet" href="style.css">
+                <script src="script.js" defer></script>
+              </head>
+              <body>
+                <h1>CoderDojo</h1>
+                <p>はじめてのHTML</p>
+                <!-- ここにbuttonを書く -->
+              </body>
+            </html>
+          css: "body { font-family: sans-serif; }\nbutton { padding: 8px 14px; }"
+          js: "// JavaScriptは次の課題で使うよ\n"
+        readonlyFiles:
+          - css
+          - js
+        checks:
+          - type: selector_exists
+            selector: "button"
+            label: "Previewにbuttonが表示される"
+          - type: text_includes
+            target: html
+            value: "<button"
+            label: "HTMLに<button>を書いた"
+        hints:
+          - speaker: mentor
+            text: "まずこれを試してみ。<button>開始</button> だね。"
+            focus:
+              file: html
+              line: 12
+          - speaker: yui
+            text: "ケン、h1やpの下に書くと見つけやすいよ。"
+            focus:
+              file: html
+              line: 12
+          - speaker: ken
+            text: "（タグで囲むと、画面の部品になるんだ……）"
+            focus:
+              file: html
+              line: 12
+        successMessage: "ボタンができた。HTMLの第一歩、クリア！"
+      return_scene: scene_after_html_check
+
+  - id: scene_after_html_check
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    messages: []
+    branches:
+      type: auto
+      choices:
+        - label: ""
+          condition:
+            flag: code_lab_completed_html_first_button
+            value: true
+          next_scene: scene_html_clear
+        - label: ""
+          condition: null
+          next_scene: scene_html_retry
+
+  - id: scene_html_retry
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「戻ってきたね。焦らなくていいよ。タグは、半角の記号も含めて形が大事なんだ」"
+        voice_character_id: char_mentor
+      - text: "「ケン、もう一回だけ見てみよう。< と > の向きも確認だよ」"
+        voice_character_id: char_yui
+      - text: "「うん。もう少しだけやる」"
+        voice_character_id: char_hero
+    next_scene: scene_html_lecture
+
+  - id: scene_html_clear
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: smile
+    messages:
+      - text: "「出た！ちゃんとボタンになってる！」"
+        voice_character_id: char_yui
+      - text: "「ただ文字を書くだけじゃなくて、意味のある形にするんだね」"
+        voice_character_id: char_hero
+      - text: "「そう。HTMLはページの骨組みだよ。次は見た目を整えよう」"
+        voice_character_id: char_mentor
+    next_scene: scene_css_lecture
+
+  - id: scene_css_lecture
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    autosave: true
+    autosave_label: "CSS: ボタンを目立たせよう"
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「CSSは、どの部品を変えるかを選んでから、見た目のルールを書く」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/css_style.svg
+      - text: "「button { background-color: tomato; } なら、buttonの背景色をtomatoにする、という意味だよ」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/css_style.svg
+      - text: "「色が変わると、自分で作った感じがするね」"
+        voice_character_id: char_yui
+      - text: "「（見た目の指示はCSSに書く……）」"
+        voice_character_id: char_hero
+      - text: "「まずこれを試してみ。さっきのボタンに色と少し丸みを足そう」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/css_style.svg
+    next_engine:
+      id: code_lab
+      config:
+        stageId: css_button_style
+        title: "CSS: ボタンを目立たせよう"
+        mission: "CSSでbuttonの背景色をtomatoにして、border-radiusを8pxにしよう。"
+        files:
+          html: |
+            <!doctype html>
+            <html>
+              <head>
+                <meta charset="utf-8">
+                <title>CoderDojo</title>
+                <link rel="stylesheet" href="style.css">
+                <script src="script.js" defer></script>
+              </head>
+              <body>
+                <h1>CoderDojo</h1>
+                <p>CSSで見た目を変えてみよう</p>
+                <button>開始</button>
+              </body>
+            </html>
+          css: "body { font-family: sans-serif; }\nbutton {\n  padding: 8px 14px;\n}"
+          js: "// JavaScriptは次の課題で使うよ\n"
+        readonlyFiles:
+          - html
+        checks:
+          - type: css_property
+            selector: "button"
+            property: "background-color"
+            value: "255, 99, 71"
+            label: "buttonの背景色がtomatoになった"
+          - type: text_includes
+            target: css
+            value: "border-radius"
+            label: "CSSにborder-radiusを書いた"
+          - type: text_includes
+            target: css
+            value: "8px"
+            label: "丸みを8pxにした"
+        hints:
+          - speaker: mentor
+            text: "まずこれを試してみ。buttonの中に background-color: tomato; を足す。"
+            focus:
+              file: css
+              line: 3
+          - speaker: mentor
+            text: "丸みは border-radius: 8px; だよ。"
+            focus:
+              file: css
+              line: 3
+          - speaker: yui
+            text: "ケン、セミコロンも忘れないでね。"
+            focus:
+              file: css
+              line: 3
+        successMessage: "ボタンの見た目が変わった。CSSの第一歩、クリア！"
+      return_scene: scene_after_css_check
+
+  - id: scene_after_css_check
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    messages: []
+    branches:
+      type: auto
+      choices:
+        - label: ""
+          condition:
+            flag: code_lab_completed_css_button_style
+            value: true
+          next_scene: scene_css_clear
+        - label: ""
+          condition: null
+          next_scene: scene_css_retry
+
+  - id: scene_css_retry
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「CSSは、かっこの中にルールを書く。場所を間違えても、直せば大丈夫」"
+        voice_character_id: char_mentor
+      - text: "「色の名前はtomato。丸みは8pxだよ、ケン」"
+        voice_character_id: char_yui
+      - text: "「（小さく直して、Previewを見る……）」"
+        voice_character_id: char_hero
+    next_scene: scene_css_lecture
+
+  - id: scene_css_clear
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: smile
+    messages:
+      - text: "「色がついた！さっきよりずっとボタンっぽい！」"
+        voice_character_id: char_yui
+      - text: "「同じHTMLでも、CSSで印象が変わるんだ」"
+        voice_character_id: char_hero
+      - text: "「いいね。最後はJavaScript。ページに反応を足す準備をしよう」"
+        voice_character_id: char_mentor
+    next_scene: scene_js_lecture
+
+  - id: scene_js_lecture
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    autosave: true
+    autosave_label: "JavaScript: console.logしよう"
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「JavaScriptは、ページに動きや判断を足す言葉だよ」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/js_console.svg
+      - text: "「本格的にボタンを動かす前に、まずconsole.logを使おう。プログラムが通ったか確認できる」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/js_console.svg
+      - text: "「デバッグの最初の道具だね」"
+        voice_character_id: char_yui
+      - text: "「console.log……エラーを探すときにも使うやつだ」"
+        voice_character_id: char_hero
+      - text: "「まずこれを試してみ。JavaScriptに console.log(\"準備OK\"); と書いてみよう」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/js_console.svg
+    next_engine:
+      id: code_lab
+      config:
+        stageId: js_button_click
+        title: "JavaScript: console.logしよう"
+        mission: "JavaScriptに console.log(\"準備OK\"); を書こう。"
+        files:
+          html: |
+            <!doctype html>
+            <html>
+              <head>
+                <meta charset="utf-8">
+                <title>CoderDojo</title>
+                <link rel="stylesheet" href="style.css">
+                <script src="script.js" defer></script>
+              </head>
+              <body>
+                <h1>CoderDojo</h1>
+                <p>JavaScriptの準備をしよう</p>
+                <button>開始</button>
+              </body>
+            </html>
+          css: "body { font-family: sans-serif; }\nbutton { padding: 8px 14px; background-color: tomato; border-radius: 8px; }"
+          js: "// ここにconsole.logを書く\n"
+        readonlyFiles:
+          - html
+          - css
+        checks:
+          - type: js_console_includes
+            value: "準備OK"
+            label: "consoleに「準備OK」と出た"
+          - type: text_includes
+            target: js
+            value: "console.log"
+            label: "JavaScriptにconsole.logを書いた"
+        hints:
+          - speaker: mentor
+            text: "まずこれを試してみ。console.log(\"準備OK\"); でいいよ。"
+            focus:
+              file: js
+              line: 2
+          - speaker: yui
+            text: "ケン、カッコと引用符のペアを見てね。"
+            focus:
+              file: js
+              line: 2
+          - speaker: ken
+            text: "（エラーが出たら、まず文字をよく見る……）"
+            focus:
+              file: js
+              line: 2
+        successMessage: "consoleに出力できた。JavaScriptの第一歩、クリア！"
+      return_scene: scene_after_js_check
+
+  - id: scene_after_js_check
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    messages: []
+    branches:
+      type: auto
+      choices:
+        - label: ""
+          condition:
+            flag: code_lab_completed_js_button_click
+            value: true
+          next_scene: scene_js_clear
+        - label: ""
+          condition: null
+          next_scene: scene_js_retry
+
+  - id: scene_js_retry
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「デバッグも根気だよ。文字列の引用符と、最後のセミコロンを見てみよう」"
+        voice_character_id: char_mentor
+      - text: "「ケン、準備OKの文字がconsoleに出れば大丈夫」"
+        voice_character_id: char_yui
+      - text: "「うん。もう一回、落ち着いて見る」"
+        voice_character_id: char_hero
+    next_scene: scene_js_lecture
+
+  - id: scene_js_clear
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: smile
+    messages:
+      - text: "「出たよ、準備OK！」"
+        voice_character_id: char_yui
+      - text: "「画面には出てないけど、プログラムの中ではちゃんと動いてるんだ」"
+        voice_character_id: char_hero
+      - text: "「その感覚が大事。次の章では、ボタンを押したときにページを変えるところまで行けるよ」"
+        voice_character_id: char_mentor
+      - text: "ケンは小さくうなずいた。白いページは、もうただの白いページには見えなかった。"
+        voice_character_id: null
+    next_scene: scene_site_intro
+
+  - id: scene_site_intro
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: smile
+    messages:
+      - text: "「ここまでで、HTMLで置く、CSSで整える、JavaScriptで確認するところまで来たね」"
+        voice_character_id: char_mentor
+      - text: "「せっかくだから、団地のおばちゃんに見せられる紹介サイトにしてみない？」"
+        voice_character_id: char_yui
+      - text: "「CoderDojoの紹介サイト……それなら、今日やったことがつながるかも」"
+        voice_character_id: char_hero
+      - text: "「まずこれを試してみ。ページの中身を少し増やして、サイトらしくしよう」"
+        voice_character_id: char_mentor
+    next_scene: scene_site_list_lecture
+
+  - id: scene_site_list_lecture
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    autosave: true
+    autosave_label: "紹介サイト: リストを作ろう"
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「紹介ページには、何を学べるかがあると親切だよ。h2で見出しを増やして、ulとliでリストにしよう」"
+        voice_character_id: char_mentor
+      - text: "「HTML、CSS、JavaScriptって並んでたら、おばちゃんにも伝わりやすいね」"
+        voice_character_id: char_yui
+      - text: "「（中身が増えると、ページっぽくなるんだ……）」"
+        voice_character_id: char_hero
+    next_engine:
+      id: code_lab
+      config:
+        stageId: html_site_list
+        title: "HTML: 学べることをリストにしよう"
+        mission: "h2、ul、liを使って、CoderDojoで学べることをリストにしよう。"
+        files:
+          html: |
+            <!doctype html>
+            <html>
+              <head>
+                <meta charset="utf-8">
+                <title>CoderDojo紹介</title>
+                <link rel="stylesheet" href="style.css">
+                <script src="script.js" defer></script>
+              </head>
+              <body>
+                <main>
+                  <h1>CoderDojo赤羽</h1>
+                  <p>プログラミングを楽しく学ぶ場所です。</p>
+                  <!-- ここにh2とul/liを書く -->
+                </main>
+              </body>
+            </html>
+          css: "body { font-family: sans-serif; }\nmain { max-width: 520px; margin: 0 auto; }"
+          js: "// JavaScriptはあとで使うよ\n"
+        readonlyFiles:
+          - css
+          - js
+        checks:
+          - type: selector_exists
+            selector: "h2"
+            label: "h2の見出しがある"
+          - type: selector_exists
+            selector: "li"
+            label: "liのリスト項目がある"
+          - type: text_includes
+            target: html
+            value: "JavaScript"
+            label: "JavaScriptをリストに書いた"
+        hints:
+          - speaker: mentor
+            text: "まずこれを試してみ。<h2>学べること</h2> をpの下に置く。"
+            focus:
+              file: html
+              line: 13
+          - speaker: mentor
+            text: "リストは <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul> だよ。"
+            focus:
+              file: html
+              line: 13
+          - speaker: yui
+            text: "ケン、liは項目ひとつ分だよ。三つ並べてみよう。"
+            focus:
+              file: html
+              line: 13
+        successMessage: "学べることのリストができた。ページの中身が増えた！"
+      return_scene: scene_after_site_list_check
+
+  - id: scene_after_site_list_check
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    messages: []
+    branches:
+      type: auto
+      choices:
+        - label: ""
+          condition:
+            flag: code_lab_completed_html_site_list
+            value: true
+          next_scene: scene_site_list_clear
+        - label: ""
+          condition: null
+          next_scene: scene_site_list_retry
+
+  - id: scene_site_list_retry
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「リストはulの中にliを入れる形だよ。入れ子をそろえると読みやすい」"
+        voice_character_id: char_mentor
+      - text: "「ケン、JavaScriptの文字も忘れないでね」"
+        voice_character_id: char_yui
+    next_scene: scene_site_list_lecture
+
+  - id: scene_site_list_clear
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: smile
+    messages:
+      - text: "「見出しとリストが入った！何を学べるか、ぱっと見てわかるね」"
+        voice_character_id: char_yui
+      - text: "「うん。お知らせのページっぽくなってきた」"
+        voice_character_id: char_hero
+      - text: "「次はリンク。別の場所へ案内できると、サイトはもっと便利になるよ」"
+        voice_character_id: char_mentor
+    next_scene: scene_site_link_lecture
+
+  - id: scene_site_link_lecture
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    autosave: true
+    autosave_label: "紹介サイト: リンクを作ろう"
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「リンクはaタグで作る。href属性に、どこへ行くかを書くんだ」"
+        voice_character_id: char_mentor
+      - text: "「今日は練習だから href=\"#\" で大丈夫。まず形を覚えよう」"
+        voice_character_id: char_mentor
+      - text: "「くわしく見る、ってあったら押したくなるね」"
+        voice_character_id: char_yui
+    next_engine:
+      id: code_lab
+      config:
+        stageId: html_site_link
+        title: "HTML: リンクを作ろう"
+        mission: "aタグとhref属性を使って、くわしく見るリンクを追加しよう。"
+        files:
+          html: |
+            <!doctype html>
+            <html>
+              <head>
+                <meta charset="utf-8">
+                <title>CoderDojo紹介</title>
+                <link rel="stylesheet" href="style.css">
+                <script src="script.js" defer></script>
+              </head>
+              <body>
+                <main>
+                  <h1>CoderDojo赤羽</h1>
+                  <p>プログラミングを楽しく学ぶ場所です。</p>
+                  <h2>学べること</h2>
+                  <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                  </ul>
+                  <!-- ここにリンクを書く -->
+                </main>
+              </body>
+            </html>
+          css: "body { font-family: sans-serif; }\nmain { max-width: 520px; margin: 0 auto; }"
+          js: "// JavaScriptはあとで使うよ\n"
+        readonlyFiles:
+          - css
+          - js
+        checks:
+          - type: selector_exists
+            selector: "a[href]"
+            label: "href属性つきのリンクがある"
+          - type: text_includes
+            target: html
+            value: "href"
+            label: "HTMLにhref属性を書いた"
+          - type: text_includes
+            target: html
+            value: "くわしく見る"
+            label: "リンクの文字が「くわしく見る」"
+        hints:
+          - speaker: mentor
+            text: "まずこれを試してみ。<a href=\"#\">くわしく見る</a> だよ。"
+            focus:
+              file: html
+              line: 19
+          - speaker: yui
+            text: "ケン、hrefはリンク先を書く属性だよ。"
+            focus:
+              file: html
+              line: 19
+        successMessage: "リンクができた。ページから案内できるようになった！"
+      return_scene: scene_after_site_link_check
+
+  - id: scene_after_site_link_check
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    messages: []
+    branches:
+      type: auto
+      choices:
+        - label: ""
+          condition:
+            flag: code_lab_completed_html_site_link
+            value: true
+          next_scene: scene_site_link_clear
+        - label: ""
+          condition: null
+          next_scene: scene_site_link_retry
+
+  - id: scene_site_link_retry
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「aタグの中にhref属性を書く。属性はタグの名前のあとに足すんだ」"
+        voice_character_id: char_mentor
+      - text: "「くわしく見る、の文字が出れば近いよ」"
+        voice_character_id: char_yui
+    next_scene: scene_site_link_lecture
+
+  - id: scene_site_link_clear
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: smile
+    messages:
+      - text: "「リンクができた！これで案内板みたいになったね」"
+        voice_character_id: char_yui
+      - text: "「hrefって、行き先を書く場所なんだ」"
+        voice_character_id: char_hero
+      - text: "「そう。次はCSSで、ページ全体をカードみたいに整えよう」"
+        voice_character_id: char_mentor
+    next_scene: scene_site_card_lecture
+
+  - id: scene_site_card_lecture
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    autosave: true
+    autosave_label: "紹介サイト: カード風にしよう"
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「サイトは中身だけでも読める。でも、余白や背景があると、ぐっと見やすくなる」"
+        voice_character_id: char_mentor
+      - text: "「mainにprofile-cardというclassをつけてある。CSSでは .profile-card で選べるよ」"
+        voice_character_id: char_mentor
+      - text: "「カードっぽくしたら、おばちゃんにも見せやすそう」"
+        voice_character_id: char_yui
+    next_engine:
+      id: code_lab
+      config:
+        stageId: css_site_card
+        title: "CSS: 紹介ページをカード風にしよう"
+        mission: ".profile-cardに背景色、padding、border-radiusを足してカード風にしよう。"
+        files:
+          html: |
+            <!doctype html>
+            <html>
+              <head>
+                <meta charset="utf-8">
+                <title>CoderDojo紹介</title>
+                <link rel="stylesheet" href="style.css">
+                <script src="script.js" defer></script>
+              </head>
+              <body>
+                <main class="profile-card">
+                  <h1>CoderDojo赤羽</h1>
+                  <p>プログラミングを楽しく学ぶ場所です。</p>
+                  <h2>学べること</h2>
+                  <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                  </ul>
+                  <a href="#">くわしく見る</a>
+                </main>
+              </body>
+            </html>
+          css: "body { font-family: sans-serif; background-color: #eaf3ff; }\n.profile-card {\n  max-width: 520px;\n  margin: 0 auto;\n}"
+          js: "// JavaScriptはあとで使うよ\n"
+        readonlyFiles:
+          - html
+          - js
+        checks:
+          - type: css_property
+            selector: ".profile-card"
+            property: "background-color"
+            value: "255, 255, 224"
+            label: ".profile-cardの背景色がlightyellowになった"
+          - type: text_includes
+            target: css
+            value: "padding"
+            label: "CSSにpaddingを書いた"
+          - type: text_includes
+            target: css
+            value: "border-radius"
+            label: "CSSにborder-radiusを書いた"
+        hints:
+          - speaker: mentor
+            text: "まずこれを試してみ。.profile-card の中に background-color: lightyellow; を足す。"
+            focus:
+              file: css
+              line: 3
+          - speaker: mentor
+            text: "余白は padding: 20px;、丸みは border-radius: 12px; でいいよ。"
+            focus:
+              file: css
+              line: 3
+          - speaker: yui
+            text: "ケン、classを選ぶときはドットをつけて .profile-card だよ。"
+            focus:
+              file: css
+              line: 2
+        successMessage: "カード風の紹介ページになった。CSSで見やすくなった！"
+      return_scene: scene_after_site_card_check
+
+  - id: scene_after_site_card_check
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    messages: []
+    branches:
+      type: auto
+      choices:
+        - label: ""
+          condition:
+            flag: code_lab_completed_css_site_card
+            value: true
+          next_scene: scene_site_card_clear
+        - label: ""
+          condition: null
+          next_scene: scene_site_card_retry
+
+  - id: scene_site_card_retry
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「.profile-cardのかっこの中に、見た目のルールを足していこう」"
+        voice_character_id: char_mentor
+      - text: "「背景色、余白、丸み。三つそろうとカードっぽくなるよ」"
+        voice_character_id: char_yui
+    next_scene: scene_site_card_lecture
+
+  - id: scene_site_card_clear
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: smile
+    messages:
+      - text: "「わ、カードみたい！これなら見やすいね」"
+        voice_character_id: char_yui
+      - text: "「同じ文章でも、余白があると読みやすい……」"
+        voice_character_id: char_hero
+      - text: "「最後はJavaScript。ボタンを押したら、ページの文字を変えてみよう」"
+        voice_character_id: char_mentor
+    next_scene: scene_site_click_lecture
+
+  - id: scene_site_click_lecture
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    autosave: true
+    autosave_label: "紹介サイト: ボタンで文字を変えよう"
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「JavaScriptでは、querySelectorで部品を探して、addEventListenerでクリックを待てる」"
+        voice_character_id: char_mentor
+      - text: "「クリックされたら、textContentで文字を書きかえる。まずこれを試してみ」"
+        voice_character_id: char_mentor
+      - text: "「押したらページが反応する。いよいよ動くサイトだね」"
+        voice_character_id: char_yui
+    next_engine:
+      id: code_lab
+      config:
+        stageId: js_site_welcome
+        title: "JavaScript: ボタンで文字を変えよう"
+        mission: "ボタンをクリックしたら、#messageの文字を「ようこそ！CoderDojoへ」に変えよう。"
+        files:
+          html: |
+            <!doctype html>
+            <html>
+              <head>
+                <meta charset="utf-8">
+                <title>CoderDojo紹介</title>
+                <link rel="stylesheet" href="style.css">
+                <script src="script.js" defer></script>
+              </head>
+              <body>
+                <main class="profile-card">
+                  <h1>CoderDojo赤羽</h1>
+                  <p id="message">プログラミングを楽しく学ぶ場所です。</p>
+                  <h2>学べること</h2>
+                  <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                  </ul>
+                  <button id="welcomeButton">メッセージを見る</button>
+                  <a href="#">くわしく見る</a>
+                </main>
+              </body>
+            </html>
+          css: "body { font-family: sans-serif; background-color: #eaf3ff; }\n.profile-card { max-width: 520px; margin: 0 auto; background-color: lightyellow; padding: 20px; border-radius: 12px; }\nbutton { padding: 8px 14px; background-color: tomato; border-radius: 8px; }"
+          js: "// ボタンとメッセージを探して、クリックで文字を変えよう\n"
+        readonlyFiles:
+          - html
+          - css
+        checks:
+          - type: text_includes
+            target: js
+            value: "addEventListener"
+            label: "クリックを待つaddEventListenerを書いた"
+          - type: text_includes
+            target: js
+            value: "textContent"
+            label: "textContentで文字を変えている"
+          - type: click_text_includes
+            clickSelector: "#welcomeButton"
+            targetSelector: "#message"
+            value: "ようこそ"
+            label: "ボタンを押すとメッセージが変わる"
+        hints:
+          - speaker: mentor
+            text: "まずこれを試してみ。const button = document.querySelector(\"#welcomeButton\"); だよ。"
+            focus:
+              file: js
+              line: 2
+          - speaker: mentor
+            text: "messageも探そう。const message = document.querySelector(\"#message\");"
+            focus:
+              file: js
+              line: 3
+          - speaker: mentor
+            text: "button.addEventListener(\"click\", () => { message.textContent = \"ようこそ！CoderDojoへ\"; });"
+            focus:
+              file: js
+              line: 4
+        successMessage: "ボタンで文字が変わった。動く紹介サイトの完成！"
+      return_scene: scene_after_site_click_check
+
+  - id: scene_after_site_click_check
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    messages: []
+    branches:
+      type: auto
+      choices:
+        - label: ""
+          condition:
+            flag: code_lab_completed_js_site_welcome
+            value: true
+          next_scene: scene_site_click_clear
+        - label: ""
+          condition: null
+          next_scene: scene_site_click_retry
+
+  - id: scene_site_click_retry
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「デバッグも根気だよ。idの名前と引用符をひとつずつ見てみよう」"
+        voice_character_id: char_mentor
+      - text: "「ケン、ボタンを押して『ようこそ』が出れば成功だよ」"
+        voice_character_id: char_yui
+    next_scene: scene_site_click_lecture
+
+  - id: scene_site_click_clear
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: smile
+    messages:
+      - text: "「押したら変わった！ちゃんと反応してる！」"
+        voice_character_id: char_yui
+      - text: "「HTMLで置いて、CSSで整えて、JavaScriptで動かす……本当につながった」"
+        voice_character_id: char_hero
+      - text: "「いいね。これなら、おばちゃんにも『サイトを作ると何ができるか』を見せられるよ」"
+        voice_character_id: char_mentor
+      - text: "ケンは完成した小さな紹介サイトを見つめた。白いページは、誰かに届く場所になっていた。"
+        voice_character_id: null
+    next_scene: scene_ch1_finish
+
+  - id: scene_ch1_finish
+    location_id: loc_start
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    autosave: true
+    autosave_label: "第1章クリア"
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: smile
+    messages:
+      - text: "第1章「HTML、CSS、JavaScriptの基礎」をクリアした。"
+        voice_character_id: null
+      - text: "HTMLで置き、CSSで整え、JavaScriptで動かす。三つの役割が、少しだけつながった。"
+        voice_character_id: null
+    game_end: true

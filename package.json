@@ -1,0 +1,44 @@
+{
+  "name": "novel2",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "refresh:engine-packages": "cd ../novel && npm run build:packages && npm pack -w @novel-engine/core -w @novel-engine/hub -w @novel-engine/maze-rpg -w @novel-engine/runner-action -w @novel-engine/memory-game -w @novel-engine/flash-calc -w @novel-engine/spot-difference -w @novel-engine/timing-game -w @novel-engine/code-lab --pack-destination ../novel2/vendor && cd ../novel2 && npm install --no-audit --ignore-scripts --legacy-peer-deps --omit=optional --prefer-offline ./vendor/novel-engine-core-0.1.0.tgz ./vendor/novel-engine-hub-0.1.0.tgz ./vendor/novel-engine-maze-rpg-0.1.0.tgz ./vendor/novel-engine-runner-action-0.1.0.tgz ./vendor/novel-engine-memory-game-0.1.0.tgz ./vendor/novel-engine-flash-calc-0.1.0.tgz ./vendor/novel-engine-spot-difference-0.1.0.tgz ./vendor/novel-engine-timing-game-0.1.0.tgz ./vendor/novel-engine-code-lab-0.1.0.tgz zustand js-yaml && npm install --no-audit --ignore-scripts --legacy-peer-deps --prefer-offline @rolldown/binding-linux-x64-gnu@1.0.1 lightningcss-linux-x64-gnu@1.32.0"
+  },
+  "dependencies": {
+    "@novel-engine/code-lab": "file:vendor/novel-engine-code-lab-0.1.0.tgz",
+    "@novel-engine/core": "file:vendor/novel-engine-core-0.1.0.tgz",
+    "@novel-engine/flash-calc": "file:vendor/novel-engine-flash-calc-0.1.0.tgz",
+    "@novel-engine/hub": "file:vendor/novel-engine-hub-0.1.0.tgz",
+    "@novel-engine/maze-rpg": "file:vendor/novel-engine-maze-rpg-0.1.0.tgz",
+    "@novel-engine/memory-game": "file:vendor/novel-engine-memory-game-0.1.0.tgz",
+    "@novel-engine/runner-action": "file:vendor/novel-engine-runner-action-0.1.0.tgz",
+    "@novel-engine/spot-difference": "file:vendor/novel-engine-spot-difference-0.1.0.tgz",
+    "@novel-engine/timing-game": "file:vendor/novel-engine-timing-game-0.1.0.tgz",
+    "@rolldown/binding-linux-x64-gnu": "^1.0.1",
+    "js-yaml": "^4.1.1",
+    "lightningcss-linux-x64-gnu": "^1.32.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "zustand": "^5.0.13"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.12.3",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^10.3.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.6.0",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.59.2",
+    "vite": "^8.0.12"
+  }
+}

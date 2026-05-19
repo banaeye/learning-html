@@ -1,0 +1,91 @@
+flags:
+  - id: code_lab_result_html_first_button
+    type: string
+    default: ""
+    description: "HTML課題の終了結果"
+  - id: code_lab_attempts_html_first_button
+    type: integer
+    default: 0
+    description: "HTML課題の挑戦回数"
+  - id: code_lab_completed_html_first_button
+    type: boolean
+    default: false
+    description: "HTML課題をクリアしたか"
+
+  - id: code_lab_result_css_button_style
+    type: string
+    default: ""
+    description: "CSS課題の終了結果"
+  - id: code_lab_attempts_css_button_style
+    type: integer
+    default: 0
+    description: "CSS課題の挑戦回数"
+  - id: code_lab_completed_css_button_style
+    type: boolean
+    default: false
+    description: "CSS課題をクリアしたか"
+
+  - id: code_lab_result_js_button_click
+    type: string
+    default: ""
+    description: "JavaScript課題の終了結果"
+  - id: code_lab_attempts_js_button_click
+    type: integer
+    default: 0
+    description: "JavaScript課題の挑戦回数"
+  - id: code_lab_completed_js_button_click
+    type: boolean
+    default: false
+    description: "JavaScript課題をクリアしたか"
+
+  - id: code_lab_result_html_site_list
+    type: string
+    default: ""
+    description: "紹介サイトのリストHTML課題の終了結果"
+  - id: code_lab_attempts_html_site_list
+    type: integer
+    default: 0
+    description: "紹介サイトのリストHTML課題の挑戦回数"
+  - id: code_lab_completed_html_site_list
+    type: boolean
+    default: false
+    description: "紹介サイトのリストHTML課題をクリアしたか"
+
+  - id: code_lab_result_html_site_link
+    type: string
+    default: ""
+    description: "紹介サイトのリンクHTML課題の終了結果"
+  - id: code_lab_attempts_html_site_link
+    type: integer
+    default: 0
+    description: "紹介サイトのリンクHTML課題の挑戦回数"
+  - id: code_lab_completed_html_site_link
+    type: boolean
+    default: false
+    description: "紹介サイトのリンクHTML課題をクリアしたか"
+
+  - id: code_lab_result_css_site_card
+    type: string
+    default: ""
+    description: "紹介サイトのカードCSS課題の終了結果"
+  - id: code_lab_attempts_css_site_card
+    type: integer
+    default: 0
+    description: "紹介サイトのカードCSS課題の挑戦回数"
+  - id: code_lab_completed_css_site_card
+    type: boolean
+    default: false
+    description: "紹介サイトのカードCSS課題をクリアしたか"
+
+  - id: code_lab_result_js_site_welcome
+    type: string
+    default: ""
+    description: "紹介サイトのクリックJS課題の終了結果"
+  - id: code_lab_attempts_js_site_welcome
+    type: integer
+    default: 0
+    description: "紹介サイトのクリックJS課題の挑戦回数"
+  - id: code_lab_completed_js_site_welcome
+    type: boolean
+    default: false
+    description: "紹介サイトのクリックJS課題をクリアしたか"

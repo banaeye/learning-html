@@ -1,0 +1,19 @@
+locations:
+  - id: loc_danchi
+    name: "団地前"
+    description: "ケンがCoderDojoへ向かう前に、おばちゃんと話す場所。"
+    background_default: backgrounds/danchimae.jpg
+    default_commands: []
+    connections:
+      - location_id: loc_start
+        label: "CoderDojoへ向かう"
+        condition: null
+    entry_scene: scene_opening
+
+  - id: loc_start
+    name: "CoderDojo教室"
+    description: "ケン、ユイ、田中メンターがHTML、CSS、JavaScriptを学ぶ教室。"
+    background_default: backgrounds/coderdojo.jpg
+    default_commands: []
+    connections: []
+    entry_scene: scene_opening

@@ -1,0 +1,40 @@
+characters:
+  - id: char_hero
+    name: "ケン"
+    name_flag: null
+    voicevox_speaker_id: 2
+    y_offset: -250
+    sprites:
+      normal: characters/hero/hero_normal.png
+      happy: characters/hero/hero_normal.png
+      thinking: characters/hero/hero_normal.png
+      talking: characters/hero/hero_talking.png
+
+  - id: char_yui
+    name: "ユイ"
+    name_flag: null
+    voicevox_speaker_id: 54
+    y_offset: -250
+    sprites:
+      normal: characters/yui/girl_normal.png
+      happy: characters/yui/girl_normal.png
+      talking: characters/yui/girl_talking.png
+
+  - id: char_mentor
+    name: "田中メンター"
+    name_flag: null
+    voicevox_speaker_id: 11
+    y_offset: -250
+    sprites:
+      normal: characters/mentor/mentor_nomal.png
+      smile: characters/mentor/mentor_nomal.png
+      talking: characters/mentor/talking.png
+
+  - id: char_obachan
+    name: "田村のおばちゃん"
+    name_flag: null
+    voicevox_speaker_id: 5
+    y_offset: -150
+    sprites:
+      normal: characters/obachan/obachan_nomal.png
+      talking: characters/obachan/obachan_talking.png
