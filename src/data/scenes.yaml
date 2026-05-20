@@ -97,10 +97,13 @@ scenes:
         voice_character_id: char_mentor
       - text: "「HTMLは骨組み。見出し、文章、ボタンみたいに、ページに何があるかを書く」"
         voice_character_id: char_mentor
+        focus_overlay_image: cg/html_css_js_roles.svg
       - text: "「CSSは見た目。色、大きさ、余白を変えて、読みやすくする」"
         voice_character_id: char_mentor
+        focus_overlay_image: cg/html_css_js_roles.svg
       - text: "「JavaScriptは動き。クリックしたら反応する、計算する、記録する。そういう部分だね」"
         voice_character_id: char_mentor
+        focus_overlay_image: cg/html_css_js_roles.svg
       - text: "「つまり、HTMLで置いて、CSSで整えて、JavaScriptで動かすんだ」"
         voice_character_id: char_yui
       - text: "「（三つとも別の役割……なら、順番に見ればよさそうだ）」"
@@ -471,9 +474,10 @@ scenes:
           - html
           - css
         checks:
-          - type: js_console_includes
+          - type: text_includes
+            target: js
             value: "準備OK"
-            label: "consoleに「準備OK」と出た"
+            label: "consoleに「準備OK」と書いた"
           - type: text_includes
             target: js
             value: "console.log"
@@ -606,6 +610,7 @@ scenes:
     messages:
       - text: "「紹介ページには、何を学べるかがあると親切だよ。h2で見出しを増やして、ulとliでリストにしよう」"
         voice_character_id: char_mentor
+        focus_overlay_image: cg/html_list.svg
       - text: "「HTML、CSS、JavaScriptって並んでたら、おばちゃんにも伝わりやすいね」"
         voice_character_id: char_yui
       - text: "「（中身が増えると、ページっぽくなるんだ……）」"
@@ -749,8 +754,10 @@ scenes:
     messages:
       - text: "「リンクはaタグで作る。href属性に、どこへ行くかを書くんだ」"
         voice_character_id: char_mentor
+        focus_overlay_image: cg/html_link.svg
       - text: "「今日は練習だから href=\"#\" で大丈夫。まず形を覚えよう」"
         voice_character_id: char_mentor
+        focus_overlay_image: cg/html_link.svg
       - text: "「くわしく見る、ってあったら押したくなるね」"
         voice_character_id: char_yui
     next_engine:
@@ -894,8 +901,10 @@ scenes:
     messages:
       - text: "「サイトは中身だけでも読める。でも、余白や背景があると、ぐっと見やすくなる」"
         voice_character_id: char_mentor
+        focus_overlay_image: cg/css_card.svg
       - text: "「mainにprofile-cardというclassをつけてある。CSSでは .profile-card で選べるよ」"
         voice_character_id: char_mentor
+        focus_overlay_image: cg/css_card.svg
       - text: "「カードっぽくしたら、おばちゃんにも見せやすそう」"
         voice_character_id: char_yui
     next_engine:
@@ -1046,8 +1055,10 @@ scenes:
     messages:
       - text: "「JavaScriptでは、querySelectorで部品を探して、addEventListenerでクリックを待てる」"
         voice_character_id: char_mentor
+        focus_overlay_image: cg/js_event.svg
       - text: "「クリックされたら、textContentで文字を書きかえる。まずこれを試してみ」"
         voice_character_id: char_mentor
+        focus_overlay_image: cg/js_event.svg
       - text: "「押したらページが反応する。いよいよ動くサイトだね」"
         voice_character_id: char_yui
     next_engine:
@@ -1090,16 +1101,15 @@ scenes:
           - type: text_includes
             target: js
             value: "addEventListener"
-            label: "クリックを待つaddEventListenerを書いた"
+            label: "addEventListenerでクリックを待っている"
           - type: text_includes
             target: js
             value: "textContent"
             label: "textContentで文字を変えている"
-          - type: click_text_includes
-            clickSelector: "#welcomeButton"
-            targetSelector: "#message"
+          - type: text_includes
+            target: js
             value: "ようこそ"
-            label: "ボタンを押すとメッセージが変わる"
+            label: "「ようこそ！CoderDojoへ」のテキストを書いた"
         hints:
           - speaker: mentor
             text: "まずこれを試してみ。const button = document.querySelector(\"#welcomeButton\"); だよ。"
@@ -1202,5 +1212,788 @@ scenes:
       - text: "第1章「HTML、CSS、JavaScriptの基礎」をクリアした。"
         voice_character_id: null
       - text: "HTMLで置き、CSSで整え、JavaScriptで動かす。三つの役割が、少しだけつながった。"
+        voice_character_id: null
+    game_end: true
+
+  # ===== 第2章: JavaScriptを深める =====
+
+  - id: scene_ch2_start
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    autosave: true
+    autosave_label: "第2章スタート"
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "3週間後のCoderDojo。ケンはまた教室に来た。"
+        voice_character_id: null
+      - text: "「今日はJavaScriptをもっと自由に使えるようにしよう。変数と関数のパーツを覚えたら、ゲームが作れるよ」"
+        voice_character_id: char_mentor
+      - text: "「ゲーム？ ケン、やろうよ」"
+        voice_character_id: char_yui
+      - text: "「（ゲームか……どんな仕組みで動くんだろう）」"
+        voice_character_id: char_hero
+    next_scene: scene_ch2_var_lecture
+
+  - id: scene_ch2_var_lecture
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「まず変数だ。let で作って、++ で1ずつ増やせる」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/js_variable.svg
+      - text: "「count++ を何回か書けば、押した回数を数えられる。ゲームのスコアはこれで作る」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/js_variable.svg
+      - text: "「（変数が箱で、++ で中身が増えるんだ）」"
+        voice_character_id: char_hero
+    next_engine:
+      id: code_lab
+      config:
+        stageId: js2_variable
+        title: "JavaScript: 変数とカウントアップ"
+        mission: "let count = 0; を作り、count++ で増やして console.log(count) を出そう。"
+        files:
+          html: |
+            <!doctype html>
+            <html>
+              <head>
+                <meta charset="utf-8">
+                <title>カウント</title>
+                <script src="script.js" defer></script>
+              </head>
+              <body>
+                <p>Consoleを見てね</p>
+              </body>
+            </html>
+          css: "body { font-family: sans-serif; }"
+          js: "// count という変数を作り、増やして、console.log で出そう\n"
+        readonlyFiles:
+          - html
+          - css
+        checks:
+          - type: text_includes
+            target: js
+            value: "count++"
+            label: "count++ でカウントアップしている"
+        hints:
+          - speaker: mentor
+            text: "まずこれを試してみ。let count = 0; と書いてから count++; そして console.log(count); だよ。"
+            focus:
+              file: js
+              line: 1
+      return_scene: scene_after_var_check
+
+  - id: scene_after_var_check
+    messages: []
+    branches:
+      type: auto
+      choices:
+        - condition:
+            flag: code_lab_completed_js2_variable
+            value: true
+          next_scene: scene_ch2_var_clear
+        - condition: null
+          next_scene: scene_ch2_var_retry
+
+  - id: scene_ch2_var_retry
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「let count = 0; から始めて、count++; で増やして、console.log(count); だよ。もう一回」"
+        voice_character_id: char_mentor
+      - text: "「できるよ、ケン」"
+        voice_character_id: char_yui
+    next_scene: scene_ch2_var_lecture
+
+  - id: scene_ch2_var_clear
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「できた。変数で数える感覚がつかめたね。次は関数だ」"
+        voice_character_id: char_mentor
+      - text: "「（++ 一つで変わる。シンプルだ）」"
+        voice_character_id: char_hero
+    next_scene: scene_ch2_function_lecture
+
+  - id: scene_ch2_function_lecture
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「関数は、処理に名前をつけて使い回せるようにするものだ。return で結果を返す」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/js_function.svg
+      - text: "「double(5) と呼べば 10 が返ってくる。引数で動きを変えられる」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/js_function.svg
+      - text: "「名前をつけると、何度でも呼び出せる。便利だね」"
+        voice_character_id: char_yui
+    next_engine:
+      id: code_lab
+      config:
+        stageId: js2_function_return
+        title: "JavaScript: 関数と return"
+        mission: "function double(n) を作り、n * 2 を return して console.log(double(5)) で 10 を出そう。"
+        files:
+          html: |
+            <!doctype html>
+            <html>
+              <head>
+                <meta charset="utf-8">
+                <title>関数</title>
+                <script src="script.js" defer></script>
+              </head>
+              <body>
+                <p>Consoleを見てね</p>
+              </body>
+            </html>
+          css: "body { font-family: sans-serif; }"
+          js: "// double という名前の関数を作り、引数の2倍を return しよう\n// console.log で動作確認しよう\n"
+        readonlyFiles:
+          - html
+          - css
+        checks:
+          - type: text_includes
+            target: js
+            value: "n * 2"
+            label: "n * 2 で2倍を計算している"
+          - type: text_includes
+            target: js
+            value: "return"
+            label: "return を使った"
+        hints:
+          - speaker: mentor
+            text: "まずこれを試してみ。function double(n) { return n * 2; } だよ。"
+            focus:
+              file: js
+              line: 1
+      return_scene: scene_after_function_check
+
+  - id: scene_after_function_check
+    messages: []
+    branches:
+      type: auto
+      choices:
+        - condition:
+            flag: code_lab_completed_js2_function_return
+            value: true
+          next_scene: scene_ch2_function_clear
+        - condition: null
+          next_scene: scene_ch2_function_retry
+
+  - id: scene_ch2_function_retry
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「function double(n) { return n * 2; } を書いて、console.log(double(5)); を確認してみ」"
+        voice_character_id: char_mentor
+    next_scene: scene_ch2_function_lecture
+
+  - id: scene_ch2_function_clear
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「いい。関数で処理をまとめる感覚がつかめたね。次は if だ」"
+        voice_character_id: char_mentor
+      - text: "「（処理に名前をつける。それで何度でも使える）」"
+        voice_character_id: char_hero
+    next_scene: scene_ch2_if_lecture
+
+  - id: scene_ch2_if_lecture
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「if は条件によって動きを変える。score が 5 以上なら「すごい！」、そうでなければ「もう一回！」だ」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/js_if.svg
+      - text: "「ゲームで「クリア」と「失敗」を分けるのも、これだね」"
+        voice_character_id: char_yui
+        focus_overlay_image: cg/js_if.svg
+      - text: "「（条件で道が分かれる。シンプルだけど、これが判断の基本か）」"
+        voice_character_id: char_hero
+    next_engine:
+      id: code_lab
+      config:
+        stageId: js2_if_score
+        title: "JavaScript: if で結果を変える"
+        mission: "let score = 8; を使って、5以上なら「すごい！」、そうでなければ「もう一回！」を console.log しよう。"
+        files:
+          html: |
+            <!doctype html>
+            <html>
+              <head>
+                <meta charset="utf-8">
+                <title>条件分岐</title>
+                <script src="script.js" defer></script>
+              </head>
+              <body>
+                <p>Consoleを見てね</p>
+              </body>
+            </html>
+          css: "body { font-family: sans-serif; }"
+          js: "let score = 8;\n// score の値によってメッセージを出し分けよう\n"
+        readonlyFiles:
+          - html
+          - css
+        checks:
+          - type: text_includes
+            target: js
+            value: "すごい"
+            label: "「すごい！」のテキストを書いた"
+          - type: text_includes
+            target: js
+            value: "if"
+            label: "if を使った"
+        hints:
+          - speaker: mentor
+            text: "まずこれを試してみ。if (score >= 5) { console.log('すごい！'); } else { console.log('もう一回！'); } だよ。"
+            focus:
+              file: js
+              line: 2
+      return_scene: scene_after_if_check
+
+  - id: scene_after_if_check
+    messages: []
+    branches:
+      type: auto
+      choices:
+        - condition:
+            flag: code_lab_completed_js2_if_score
+            value: true
+          next_scene: scene_ch2_if_clear
+        - condition: null
+          next_scene: scene_ch2_if_retry
+
+  - id: scene_ch2_if_retry
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「if (score >= 5) の中に console.log('すごい！'); を書いて、else の中に 'もう一回！' だよ」"
+        voice_character_id: char_mentor
+    next_scene: scene_ch2_if_lecture
+
+  - id: scene_ch2_if_clear
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「いいね。次は複数のデータをまとめて扱う、配列だ」"
+        voice_character_id: char_mentor
+    next_scene: scene_ch2_array_lecture
+
+  - id: scene_ch2_array_lecture
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「配列は、複数の値をまとめて入れる箱だ。push で後ろに追加できる」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/js_array.svg
+      - text: "「history.length で今何個入っているかもわかる。スコアの履歴を記録するのに使えるよ」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/js_array.svg
+      - text: "「何回やったか記録できるんだね」"
+        voice_character_id: char_yui
+    next_engine:
+      id: code_lab
+      config:
+        stageId: js2_array_history
+        title: "JavaScript: 配列にスコアを記録"
+        mission: "let history = []; を作り、push でスコアを3つ追加して、history.length を console.log しよう。"
+        files:
+          html: |
+            <!doctype html>
+            <html>
+              <head>
+                <meta charset="utf-8">
+                <title>配列</title>
+                <script src="script.js" defer></script>
+              </head>
+              <body>
+                <p>Consoleを見てね</p>
+              </body>
+            </html>
+          css: "body { font-family: sans-serif; }"
+          js: "let history = [];\n// スコアを3つ記録して、いくつあるか console.log しよう\n"
+        readonlyFiles:
+          - html
+          - css
+        checks:
+          - type: text_includes
+            target: js
+            value: "history.push"
+            label: "history.push でスコアを追加している"
+          - type: text_includes
+            target: js
+            value: "push"
+            label: "push を使った"
+        hints:
+          - speaker: mentor
+            text: "まずこれを試してみ。history.push(3); history.push(7); history.push(5); そして console.log(history.length); だよ。"
+            focus:
+              file: js
+              line: 2
+      return_scene: scene_after_array_check
+
+  - id: scene_after_array_check
+    messages: []
+    branches:
+      type: auto
+      choices:
+        - condition:
+            flag: code_lab_completed_js2_array_history
+            value: true
+          next_scene: scene_ch2_array_clear
+        - condition: null
+          next_scene: scene_ch2_array_retry
+
+  - id: scene_ch2_array_retry
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「history.push(値); を3回書いてから、console.log(history.length); で確認してみ」"
+        voice_character_id: char_mentor
+    next_scene: scene_ch2_array_lecture
+
+  - id: scene_ch2_array_clear
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「配列で記録できた。残りはタイマーだ。時間を測れるようになったら、ゲームが作れる」"
+        voice_character_id: char_mentor
+      - text: "「（変数、関数、if、配列……あとタイマー。全部つながると、ゲームになるのか）」"
+        voice_character_id: char_hero
+    next_scene: scene_ch2_timer_lecture
+
+  - id: scene_ch2_timer_lecture
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「setTimeout は、指定した時間が経ったら処理を動かすものだ。3000 は3秒を意味する」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/js_timer.svg
+      - text: "「ボタンを押した3秒後に「終了！」と出れば成功だ。まずこれを試してみ」"
+        voice_character_id: char_mentor
+        focus_overlay_image: cg/js_timer.svg
+      - text: "「時間を測れる。ゲームっぽくなってきた」"
+        voice_character_id: char_yui
+    next_engine:
+      id: code_lab
+      config:
+        stageId: js2_timer
+        title: "JavaScript: setTimeout でタイマー"
+        mission: "ボタンを押すと3秒後に #msg の文字が「終了！」に変わるようにしよう。"
+        files:
+          html: |
+            <!doctype html>
+            <html>
+              <head>
+                <meta charset="utf-8">
+                <title>タイマー</title>
+                <script src="script.js" defer></script>
+              </head>
+              <body>
+                <p id="msg">待機中</p>
+                <button id="start-btn">スタート</button>
+              </body>
+            </html>
+          css: "body { font-family: sans-serif; padding: 24px; }"
+          js: "const btn = document.querySelector('#start-btn');\nconst msg = document.querySelector('#msg');\nbtn.addEventListener('click', () => {\n  // 3秒後に msg.textContent を「終了！」にしよう\n});\n"
+        readonlyFiles:
+          - html
+          - css
+        checks:
+          - type: selector_exists
+            selector: "#msg"
+            label: "#msg がある"
+          - type: text_includes
+            target: js
+            value: "setTimeout"
+            label: "setTimeout を使った"
+          - type: click_text_includes
+            selector: "#start-btn"
+            target: "#msg"
+            value: "終了"
+            wait: 3500
+            label: "3秒後に「終了！」と表示された"
+        hints:
+          - speaker: mentor
+            text: "まずこれを試してみ。setTimeout(() => { msg.textContent = '終了！'; }, 3000); だよ。"
+            focus:
+              file: js
+              line: 4
+      return_scene: scene_after_timer_check
+
+  - id: scene_after_timer_check
+    messages: []
+    branches:
+      type: auto
+      choices:
+        - condition:
+            flag: code_lab_completed_js2_timer
+            value: true
+          next_scene: scene_ch2_timer_clear
+        - condition: null
+          next_scene: scene_ch2_timer_retry
+
+  - id: scene_ch2_timer_retry
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「addEventListener の中に setTimeout(() => { msg.textContent = '終了！'; }, 3000); を書いて確認してみ」"
+        voice_character_id: char_mentor
+    next_scene: scene_ch2_timer_lecture
+
+  - id: scene_ch2_timer_clear
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「よし。変数、関数、if、配列、タイマーと揃った。全部つなげよう」"
+        voice_character_id: char_mentor
+      - text: "「これ全部つなげたら、本物のゲームになるんじゃない」"
+        voice_character_id: char_yui
+      - text: "「（変数で数えて、タイマーで終わらせて……順番はわかる）」"
+        voice_character_id: char_hero
+    next_scene: scene_ch2_game_lecture
+
+  - id: scene_ch2_game_lecture
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    autosave: true
+    autosave_label: "第2章: クリックゲームを作ろう"
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「「スタート」を押すと10秒カウントダウン。「クリック！」を押すたびスコアが +1。10秒後に結果を表示するゲームだ」"
+        voice_character_id: char_mentor
+      - text: "「まずこれを試してみ。スタートボタンから動かして確認する」"
+        voice_character_id: char_mentor
+    next_engine:
+      id: code_lab
+      config:
+        stageId: js2_click_game
+        title: "JavaScript: クリックゲームを完成させよう"
+        mission: "スタートで10秒カウント開始。クリック！でスコアを数えて、10秒後に結果を表示しよう。"
+        files:
+          html: |
+            <!doctype html>
+            <html>
+              <head>
+                <meta charset="utf-8">
+                <title>クリックゲーム</title>
+                <link rel="stylesheet" href="style.css">
+                <script src="script.js" defer></script>
+              </head>
+              <body>
+                <h1>クリックゲーム</h1>
+                <p>残り時間: <span id="timer">10</span>秒</p>
+                <p>スコア: <span id="score">0</span></p>
+                <button id="start-btn">スタート</button>
+                <button id="click-btn" disabled>クリック！</button>
+                <p id="result"></p>
+              </body>
+            </html>
+          css: |
+            body { font-family: sans-serif; padding: 24px; }
+            button { font-size: 18px; margin: 8px; padding: 8px 20px; }
+            #result { font-size: 22px; font-weight: bold; color: #16492d; }
+          js: |
+            const startBtn = document.querySelector('#start-btn');
+            const clickBtn = document.querySelector('#click-btn');
+            const scoreEl = document.querySelector('#score');
+            const timerEl = document.querySelector('#timer');
+            const resultEl = document.querySelector('#result');
+
+            let score = 0;
+
+            startBtn.addEventListener('click', () => {
+              score = 0;
+              scoreEl.textContent = score;
+              timerEl.textContent = 10;
+              clickBtn.disabled = false;
+              startBtn.disabled = true;
+              resultEl.textContent = '';
+
+              // ここに: setIntervalで毎秒タイマーを減らして
+              // 0になったらゲーム終了、スコアを表示しよう
+
+            });
+
+            clickBtn.addEventListener('click', () => {
+              // ここに: score++ してスコアを表示しよう
+            });
+        readonlyFiles:
+          - html
+          - css
+        checks:
+          - type: selector_exists
+            selector: "#score"
+            label: "#score がある"
+          - type: selector_exists
+            selector: "#start-btn"
+            label: "#start-btn がある"
+          - type: selector_exists
+            selector: "#click-btn"
+            label: "#click-btn がある"
+          - type: text_includes
+            target: js
+            value: "setTimeout"
+            label: "setTimeout を使った"
+          - type: text_includes
+            target: js
+            value: "score"
+            label: "score 変数を使った"
+        hints:
+          - speaker: mentor
+            text: "setIntervalで毎秒カウントを減らして、0になったらclearInterval。clickBtnのclickでscore++してscoreEl.textContentを更新しよう。"
+            focus:
+              file: js
+              line: 19
+          - speaker: yui
+            text: "できそう？ まず clickBtn のほうから書いてみたら？"
+      return_scene: scene_after_game_check
+
+  - id: scene_after_game_check
+    messages: []
+    branches:
+      type: auto
+      choices:
+        - condition:
+            flag: code_lab_completed_js2_click_game
+            value: true
+          next_scene: scene_ch2_game_clear
+        - condition: null
+          next_scene: scene_ch2_game_retry
+
+  - id: scene_ch2_game_retry
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_mentor
+        position: right
+        expression: normal
+    messages:
+      - text: "「clickBtn の中で score++ と scoreEl.textContent = score; から始めてみ。タイマーはその後だ」"
+        voice_character_id: char_mentor
+      - text: "「デバッグも根気だよ」"
+        voice_character_id: char_mentor
+    next_scene: scene_ch2_game_lecture
+
+  - id: scene_ch2_game_clear
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: smile
+    messages:
+      - text: "「やった！ ケンが作ったゲームで遊べる！」"
+        voice_character_id: char_yui
+      - text: "「（自分のコードで、人が楽しんでる……）」"
+        voice_character_id: char_hero
+      - text: "「プログラムは道具だ。デバッグも根気だよ」"
+        voice_character_id: char_mentor
+    next_scene: scene_ch2_finish
+
+  - id: scene_ch2_finish
+    location_id: loc_ch2
+    background: backgrounds/coderdojo.jpg
+    bgm: audio/bgm/coderdojo.mp3
+    autosave: true
+    autosave_label: "第2章クリア"
+    characters:
+      - character_id: char_hero
+        position: left
+        expression: normal
+      - character_id: char_yui
+        position: center
+        expression: happy
+      - character_id: char_mentor
+        position: right
+        expression: smile
+    messages:
+      - text: "第2章「JavaScriptを深める」をクリアした。"
+        voice_character_id: null
+      - text: "変数で数え、関数でまとめ、if で判断し、配列で記録し、タイマーで動かす。ゲームができた。"
         voice_character_id: null
     game_end: true
