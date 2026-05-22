@@ -1,0 +1,713 @@
+{
+  "version": 1,
+  "entries": {
+    "b199948c1bef8fae65543c66847e03831c182617": {
+      "key": "b199948c1bef8fae65543c66847e03831c182617",
+      "text": "「ケンちゃん、今日はまたパソコンの集まりかい？」",
+      "voiceText": "「ケンちゃん、今日はまたパソコンの集まりかい？」",
+      "speakerId": 5
+    },
+    "d77a4db3cdfb9caf99585f867cef463120a79c80": {
+      "key": "d77a4db3cdfb9caf99585f867cef463120a79c80",
+      "text": "「はい。今日はHTMLを描いてみようかなって」",
+      "voiceText": "「はい。今日はHTMLを描いてみようかなって」",
+      "speakerId": 2
+    },
+    "72a1d27a3acf0d06169a0f5e7388374f8d82a595": {
+      "key": "72a1d27a3acf0d06169a0f5e7388374f8d82a595",
+      "text": "「へえ、HTML。絵みたいに描くんかい？」",
+      "voiceText": "「へえ、HTML。絵みたいに描くんかい？」",
+      "speakerId": 5
+    },
+    "6b906e3b46518993e557e657849a446856278bee": {
+      "key": "6b906e3b46518993e557e657849a446856278bee",
+      "text": "「たぶん、ホームページの骨組みを書くものです。CSSで見た目を変えて、JavaScriptで動かすって聞きました」",
+      "voiceText": "「たぶん、ホームページの骨組みを書くものです。CSSで見た目を変えて、JavaScriptで動かすって聞きました」",
+      "speakerId": 2
+    },
+    "c8bab932335d44836c536c02c211f2082208fbfc": {
+      "key": "c8bab932335d44836c536c02c211f2082208fbfc",
+      "text": "「ふふ。骨組みに服を着せて、ちょっと動かすんやね」",
+      "voiceText": "「ふふ。骨組みに服を着せて、ちょっと動かすんやね」",
+      "speakerId": 5
+    },
+    "849e01f7ecb13fc6a2054dd5f0ac0e16535c4094": {
+      "key": "849e01f7ecb13fc6a2054dd5f0ac0e16535c4094",
+      "text": "「そう考えると、少しわかりやすいかも……」",
+      "voiceText": "「そう考えると、少しわかりやすいかも……」",
+      "speakerId": 2
+    },
+    "83e48fb1724217d576b215df39692b7748d436a4": {
+      "key": "83e48fb1724217d576b215df39692b7748d436a4",
+      "text": "「サイトを作れるとね、自分の考えや好きなものを、遠くの人にも見せられるんだよ」",
+      "voiceText": "「サイトを作れるとね、自分の考えや好きなものを、遠くの人にも見せられるんだよ」",
+      "speakerId": 5
+    },
+    "6e883df772051bc8971f253bc0e6eaa62950f8a8": {
+      "key": "6e883df772051bc8971f253bc0e6eaa62950f8a8",
+      "text": "「遠くの人にも……」",
+      "voiceText": "「遠くの人にも……」",
+      "speakerId": 2
+    },
+    "a9342c447f3343be966d9afeb7d91dc53e5acf0d": {
+      "key": "a9342c447f3343be966d9afeb7d91dc53e5acf0d",
+      "text": "「お店のお知らせでも、友だちへの案内でも、誰かの困りごとを助ける道具にもなる。そういうもんだよ」",
+      "voiceText": "「お店のお知らせでも、友だちへの案内でも、誰かの困りごとを助ける道具にもなる。そういうもんだよ」",
+      "speakerId": 5
+    },
+    "7bd82bbbdc78c7035fdf943391d238a44c495545": {
+      "key": "7bd82bbbdc78c7035fdf943391d238a44c495545",
+      "text": "「じゃあ、今日はCoderDojoでHTMLを書いてみます」",
+      "voiceText": "「じゃあ、今日はCoderDojoでHTMLを書いてみます」",
+      "speakerId": 2
+    },
+    "6f740b384ac8a465786a1279471ccc248f5279bb": {
+      "key": "6f740b384ac8a465786a1279471ccc248f5279bb",
+      "text": "「行っておいで、ケンちゃん。分からないことに本気になるのが、子どもの強さだよ」",
+      "voiceText": "「行っておいで、ケンちゃん。分からないことに本気になるのが、子どもの強さだよ」",
+      "speakerId": 5
+    },
+    "4e1442fc1eed2719fd202a06bcebb3fd3e1d06d8": {
+      "key": "4e1442fc1eed2719fd202a06bcebb3fd3e1d06d8",
+      "text": "「HTML、CSS、JavaScript……名前は聞いたことあるけど」",
+      "voiceText": "「HTML、CSS、JavaScript……名前は聞いたことあるけど」",
+      "speakerId": 2
+    },
+    "17f59efeea87e4f4d7ed6926e90814225083f080": {
+      "key": "17f59efeea87e4f4d7ed6926e90814225083f080",
+      "text": "「大丈夫。今日はひとつずつ進もう、ケン」",
+      "voiceText": "「大丈夫。今日はひとつずつ進もう、ケン」",
+      "speakerId": 54
+    },
+    "bfac518d47212a52ac37e074fdb6d9bf215b9fa2": {
+      "key": "bfac518d47212a52ac37e074fdb6d9bf215b9fa2",
+      "text": "「まずこれを試してみ。小さく作って、すぐ確認する。それが今日のコツだよ」",
+      "voiceText": "「まずこれを試してみ。小さく作って、すぐ確認する。それが今日のコツだよ」",
+      "speakerId": 11
+    },
+    "9da918f8b78528bdd6de6818295086e8b88c7284": {
+      "key": "9da918f8b78528bdd6de6818295086e8b88c7284",
+      "text": "「Webページは、だいたい三つの役割に分けて考えるとわかりやすいよ」",
+      "voiceText": "「Webページは、だいたい三つの役割に分けて考えるとわかりやすいよ」",
+      "speakerId": 11
+    },
+    "032c1bb70f1065071ad90053c63c2278d731d6c0": {
+      "key": "032c1bb70f1065071ad90053c63c2278d731d6c0",
+      "text": "「HTMLは骨組み。見出し、文章、ボタンみたいに、ページに何があるかを書く」",
+      "voiceText": "「HTMLは骨組み。見出し、文章、ボタンみたいに、ページに何があるかを書く」",
+      "speakerId": 11
+    },
+    "f9bd2e39194b51f659302473aa7fea416f09117f": {
+      "key": "f9bd2e39194b51f659302473aa7fea416f09117f",
+      "text": "「CSSは見た目。色、大きさ、余白を変えて、読みやすくする」",
+      "voiceText": "「CSSは見た目。色、大きさ、余白を変えて、読みやすくする」",
+      "speakerId": 11
+    },
+    "4731ec2cd926362e5883af6bbf38cfc9a14e736d": {
+      "key": "4731ec2cd926362e5883af6bbf38cfc9a14e736d",
+      "text": "「JavaScriptは動き。クリックしたら反応する、計算する、記録する。そういう部分だね」",
+      "voiceText": "「JavaScriptは動き。クリックしたら反応する、計算する、記録する。そういう部分だね」",
+      "speakerId": 11
+    },
+    "c2f441eb1f2c181957b124ab211220bb266532a8": {
+      "key": "c2f441eb1f2c181957b124ab211220bb266532a8",
+      "text": "「つまり、HTMLで置いて、CSSで整えて、JavaScriptで動かすんだ」",
+      "voiceText": "「つまり、HTMLで置いて、CSSで整えて、JavaScriptで動かすんだ」",
+      "speakerId": 54
+    },
+    "d9284268378ca102dc250b77356371eb6496d97c": {
+      "key": "d9284268378ca102dc250b77356371eb6496d97c",
+      "text": "「（三つとも別の役割……なら、順番に見ればよさそうだ）」",
+      "voiceText": "「（三つとも別の役割……なら、順番に見ればよさそうだ）」",
+      "speakerId": 2
+    },
+    "05430306ab6ff6eecf944800924fbff91e3bc21f": {
+      "key": "05430306ab6ff6eecf944800924fbff91e3bc21f",
+      "text": "「じゃあ最初はHTML。画面にボタンを置いてみよう」",
+      "voiceText": "「じゃあ最初はHTML。画面にボタンを置いてみよう」",
+      "speakerId": 11
+    },
+    "de6d1f90c42b3faa1cbc81119ee3d8df79d0c446": {
+      "key": "de6d1f90c42b3faa1cbc81119ee3d8df79d0c446",
+      "text": "「HTMLのheadには、CSSとJavaScriptのファイルを読み込む行も書いておくよ。今日は style.css と script.js につないである」",
+      "voiceText": "「HTMLのheadには、CSSとJavaScriptのファイルを読み込む行も書いておくよ。今日は style.css と script.js につないである」",
+      "speakerId": 11
+    },
+    "e2c2830de382377ccc473b34d512cd0bd2ae2dcc": {
+      "key": "e2c2830de382377ccc473b34d512cd0bd2ae2dcc",
+      "text": "「HTMLはタグで書くんだ。エディタが開いたら、最初に解説が流れるから見てみて」",
+      "voiceText": "「HTMLはタグで書くんだ。エディタが開いたら、最初に解説が流れるから見てみて」",
+      "speakerId": 11
+    },
+    "45037a466d4aea4c4a7b79f8379fb7a638212f45": {
+      "key": "45037a466d4aea4c4a7b79f8379fb7a638212f45",
+      "text": "「うん、やってみる」",
+      "voiceText": "「うん、やってみる」",
+      "speakerId": 2
+    },
+    "3b65f8e377878f507b51a0eb3a835c4a3baee049": {
+      "key": "3b65f8e377878f507b51a0eb3a835c4a3baee049",
+      "text": "「戻ってきたね。焦らなくていいよ。タグは、半角の記号も含めて形が大事なんだ」",
+      "voiceText": "「戻ってきたね。焦らなくていいよ。タグは、半角の記号も含めて形が大事なんだ」",
+      "speakerId": 11
+    },
+    "17959b5d0e576be4b98a589fb0bc07caf3c7fbc8": {
+      "key": "17959b5d0e576be4b98a589fb0bc07caf3c7fbc8",
+      "text": "「ケン、もう一回だけ見てみよう。< と > の向きも確認だよ」",
+      "voiceText": "「ケン、もう一回だけ見てみよう。< と > の向きも確認だよ」",
+      "speakerId": 54
+    },
+    "8c74b3098944f9639b975901f87348e74497a0b4": {
+      "key": "8c74b3098944f9639b975901f87348e74497a0b4",
+      "text": "「うん。もう少しだけやる」",
+      "voiceText": "「うん。もう少しだけやる」",
+      "speakerId": 2
+    },
+    "2d589f969882376b2105a9c6dd273d080acc2ce9": {
+      "key": "2d589f969882376b2105a9c6dd273d080acc2ce9",
+      "text": "「出た！ちゃんとボタンになってる！」",
+      "voiceText": "「出た！ちゃんとボタンになってる！」",
+      "speakerId": 54
+    },
+    "b3949c4473103e11aefc60132f434a98b45cacd0": {
+      "key": "b3949c4473103e11aefc60132f434a98b45cacd0",
+      "text": "「ただ文字を書くだけじゃなくて、意味のある形にするんだね」",
+      "voiceText": "「ただ文字を書くだけじゃなくて、意味のある形にするんだね」",
+      "speakerId": 2
+    },
+    "c64289ab0d2932d06482ff01c8d8eeb99e9dc1d1": {
+      "key": "c64289ab0d2932d06482ff01c8d8eeb99e9dc1d1",
+      "text": "「そう。HTMLはページの骨組みだよ。次は見た目を整えよう」",
+      "voiceText": "「そう。HTMLはページの骨組みだよ。次は見た目を整えよう」",
+      "speakerId": 11
+    },
+    "61e7154a056fdfd3ef966ee132988b0b2ec8c050": {
+      "key": "61e7154a056fdfd3ef966ee132988b0b2ec8c050",
+      "text": "「CSSは見た目のルールを書くところだ。エディタで解説を見ながら試してみて」",
+      "voiceText": "「CSSは見た目のルールを書くところだ。エディタで解説を見ながら試してみて」",
+      "speakerId": 11
+    },
+    "9059aadaff1719a544397062f0314e95425074c1": {
+      "key": "9059aadaff1719a544397062f0314e95425074c1",
+      "text": "「色が変わると、自分で作った感じがするね」",
+      "voiceText": "「色が変わると、自分で作った感じがするね」",
+      "speakerId": 54
+    },
+    "2329c426e2a1e5129bcecd5a9b619a90a6976f33": {
+      "key": "2329c426e2a1e5129bcecd5a9b619a90a6976f33",
+      "text": "「CSSは、かっこの中にルールを書く。場所を間違えても、直せば大丈夫」",
+      "voiceText": "「CSSは、かっこの中にルールを書く。場所を間違えても、直せば大丈夫」",
+      "speakerId": 11
+    },
+    "e471ba60d4e5dfd216bb4bd4042b8172f7ad767b": {
+      "key": "e471ba60d4e5dfd216bb4bd4042b8172f7ad767b",
+      "text": "「色の名前はtomato。丸みは8pxだよ、ケン」",
+      "voiceText": "「色の名前はtomato。丸みは8pxだよ、ケン」",
+      "speakerId": 54
+    },
+    "7c6b3b7fb8ab9659cfc5d9cf1a6d68a2b6321e4a": {
+      "key": "7c6b3b7fb8ab9659cfc5d9cf1a6d68a2b6321e4a",
+      "text": "「（小さく直して、Previewを見る……）」",
+      "voiceText": "「（小さく直して、Previewを見る……）」",
+      "speakerId": 2
+    },
+    "dff11bdde972960a8e1962e9cdbfb9641f8f7939": {
+      "key": "dff11bdde972960a8e1962e9cdbfb9641f8f7939",
+      "text": "「色がついた！さっきよりずっとボタンっぽい！」",
+      "voiceText": "「色がついた！さっきよりずっとボタンっぽい！」",
+      "speakerId": 54
+    },
+    "2d8864550c7c20d4a734fab8a857da08c040eb65": {
+      "key": "2d8864550c7c20d4a734fab8a857da08c040eb65",
+      "text": "「同じHTMLでも、CSSで印象が変わるんだ」",
+      "voiceText": "「同じHTMLでも、CSSで印象が変わるんだ」",
+      "speakerId": 2
+    },
+    "177e3dde61c233461dc7d85bb8acde1eee86e8d3": {
+      "key": "177e3dde61c233461dc7d85bb8acde1eee86e8d3",
+      "text": "「いいね。最後はJavaScript。ページに反応を足す準備をしよう」",
+      "voiceText": "「いいね。最後はJavaScript。ページに反応を足す準備をしよう」",
+      "speakerId": 11
+    },
+    "1494e8a7a574334f4e0a522dc69eb78148da96b6": {
+      "key": "1494e8a7a574334f4e0a522dc69eb78148da96b6",
+      "text": "「JavaScriptはページに動きを足す言葉だ。エディタで解説を見ながら試してみよう」",
+      "voiceText": "「JavaScriptはページに動きを足す言葉だ。エディタで解説を見ながら試してみよう」",
+      "speakerId": 11
+    },
+    "1f5b07f163d7797f7d6bb39a770ddffdedf7cf40": {
+      "key": "1f5b07f163d7797f7d6bb39a770ddffdedf7cf40",
+      "text": "「console.log……エラーを探すときにも使うんだ」",
+      "voiceText": "「console.log……エラーを探すときにも使うんだ」",
+      "speakerId": 2
+    },
+    "fa1e341dc1fd7b5be4f5188a3006c6c550d30a6f": {
+      "key": "fa1e341dc1fd7b5be4f5188a3006c6c550d30a6f",
+      "text": "「デバッグも根気だよ。文字列の引用符と、最後のセミコロンを見てみよう」",
+      "voiceText": "「デバッグも根気だよ。文字列の引用符と、最後のセミコロンを見てみよう」",
+      "speakerId": 11
+    },
+    "d957e8f4152265c2df791efd3d4116aa47a5337e": {
+      "key": "d957e8f4152265c2df791efd3d4116aa47a5337e",
+      "text": "「ケン、準備OKの文字がconsoleに出れば大丈夫」",
+      "voiceText": "「ケン、準備OKの文字がconsoleに出れば大丈夫」",
+      "speakerId": 54
+    },
+    "44f376f549984cfb3c92f4d88603b1c685fe8aff": {
+      "key": "44f376f549984cfb3c92f4d88603b1c685fe8aff",
+      "text": "「うん。もう一回、落ち着いて見る」",
+      "voiceText": "「うん。もう一回、落ち着いて見る」",
+      "speakerId": 2
+    },
+    "95ba7ff3e07c36c500e00f7690d55f2b99fbee3a": {
+      "key": "95ba7ff3e07c36c500e00f7690d55f2b99fbee3a",
+      "text": "「出たよ、準備OK！」",
+      "voiceText": "「出たよ、準備OK！」",
+      "speakerId": 54
+    },
+    "8741ea22869dc5da8053bf09406daf88ea8bed5c": {
+      "key": "8741ea22869dc5da8053bf09406daf88ea8bed5c",
+      "text": "「画面には出てないけど、プログラムの中ではちゃんと動いてるんだ」",
+      "voiceText": "「画面には出てないけど、プログラムの中ではちゃんと動いてるんだ」",
+      "speakerId": 2
+    },
+    "f280641d7475ee78c456c2566d1a3eae26f76732": {
+      "key": "f280641d7475ee78c456c2566d1a3eae26f76732",
+      "text": "「その感覚が大事。次の章では、ボタンを押したときにページを変えるところまで行けるよ」",
+      "voiceText": "「その感覚が大事。次の章では、ボタンを押したときにページを変えるところまで行けるよ」",
+      "speakerId": 11
+    },
+    "d64e8f727038bcc51c9f199dbb73574c0aa48287": {
+      "key": "d64e8f727038bcc51c9f199dbb73574c0aa48287",
+      "text": "「ここまでで、HTMLで置く、CSSで整える、JavaScriptで確認するところまで来たね」",
+      "voiceText": "「ここまでで、HTMLで置く、CSSで整える、JavaScriptで確認するところまで来たね」",
+      "speakerId": 11
+    },
+    "0c567593c7e21f8413a9c97c9273f5bea038636a": {
+      "key": "0c567593c7e21f8413a9c97c9273f5bea038636a",
+      "text": "「せっかくだから、団地のおばちゃんに見せられる紹介サイトにしてみない？」",
+      "voiceText": "「せっかくだから、団地のおばちゃんに見せられる紹介サイトにしてみない？」",
+      "speakerId": 54
+    },
+    "339d94a6424365b7ba700872fd70b1f7bbdc786a": {
+      "key": "339d94a6424365b7ba700872fd70b1f7bbdc786a",
+      "text": "「CoderDojoの紹介サイト……それなら、今日やったことがつながるかも」",
+      "voiceText": "「CoderDojoの紹介サイト……それなら、今日やったことがつながるかも」",
+      "speakerId": 2
+    },
+    "aace7381ed96a2f3d29887b0e59665d1f2a9ec9e": {
+      "key": "aace7381ed96a2f3d29887b0e59665d1f2a9ec9e",
+      "text": "「まずこれを試してみ。ページの中身を少し増やして、サイトらしくしよう」",
+      "voiceText": "「まずこれを試してみ。ページの中身を少し増やして、サイトらしくしよう」",
+      "speakerId": 11
+    },
+    "96efde4d087b0951028cd6f18bf645f1797a17b8": {
+      "key": "96efde4d087b0951028cd6f18bf645f1797a17b8",
+      "text": "「紹介ページには、何を学べるかがあると親切だよ。h2で見出しを増やして、ulとliでリストにしよう」",
+      "voiceText": "「紹介ページには、何を学べるかがあると親切だよ。h2で見出しを増やして、ulとliでリストにしよう」",
+      "speakerId": 11
+    },
+    "b26a85af9dd03b1b184866c49786fd61b5c5c2a7": {
+      "key": "b26a85af9dd03b1b184866c49786fd61b5c5c2a7",
+      "text": "「HTML、CSS、JavaScriptって並んでたら、おばちゃんにも伝わりやすいね」",
+      "voiceText": "「HTML、CSS、JavaScriptって並んでたら、おばちゃんにも伝わりやすいね」",
+      "speakerId": 54
+    },
+    "ff8ec5a3ef1683addfbcd0bfd27c9d8beb817261": {
+      "key": "ff8ec5a3ef1683addfbcd0bfd27c9d8beb817261",
+      "text": "「（中身が増えると、ページっぽくなるんだ……）」",
+      "voiceText": "「（中身が増えると、ページっぽくなるんだ……）」",
+      "speakerId": 2
+    },
+    "9d0b9ead335de9fd4d0582a284afd62591ea277e": {
+      "key": "9d0b9ead335de9fd4d0582a284afd62591ea277e",
+      "text": "「リストはulの中にliを入れる形だよ。入れ子をそろえると読みやすい」",
+      "voiceText": "「リストはulの中にliを入れる形だよ。入れ子をそろえると読みやすい」",
+      "speakerId": 11
+    },
+    "855d363e9960251761f655d66fc3228a6f785e58": {
+      "key": "855d363e9960251761f655d66fc3228a6f785e58",
+      "text": "「ケン、JavaScriptの文字も忘れないでね」",
+      "voiceText": "「ケン、JavaScriptの文字も忘れないでね」",
+      "speakerId": 54
+    },
+    "a1262ccb35dfb5a1fbb48a1ca47a126583d59856": {
+      "key": "a1262ccb35dfb5a1fbb48a1ca47a126583d59856",
+      "text": "「見出しとリストが入った！何を学べるか、ぱっと見てわかるね」",
+      "voiceText": "「見出しとリストが入った！何を学べるか、ぱっと見てわかるね」",
+      "speakerId": 54
+    },
+    "764ddd33b728b1586bf4170b6cb78f58696d8728": {
+      "key": "764ddd33b728b1586bf4170b6cb78f58696d8728",
+      "text": "「うん。お知らせのページっぽくなってきた」",
+      "voiceText": "「うん。お知らせのページっぽくなってきた」",
+      "speakerId": 2
+    },
+    "8e90609e0376ea7118b0da10b1c559d66a72f7f1": {
+      "key": "8e90609e0376ea7118b0da10b1c559d66a72f7f1",
+      "text": "「次はリンク。別の場所へ案内できると、サイトはもっと便利になるよ」",
+      "voiceText": "「次はリンク。別の場所へ案内できると、サイトはもっと便利になるよ」",
+      "speakerId": 11
+    },
+    "a3a33f8be30e56a8584c407eda8ba8e9af757094": {
+      "key": "a3a33f8be30e56a8584c407eda8ba8e9af757094",
+      "text": "「リンクはaタグで作る。href属性に、どこへ行くかを書くんだ」",
+      "voiceText": "「リンクはaタグで作る。href属性に、どこへ行くかを書くんだ」",
+      "speakerId": 11
+    },
+    "c22e080ff21a0b681172ec692e6f8600c1d4f822": {
+      "key": "c22e080ff21a0b681172ec692e6f8600c1d4f822",
+      "text": "「今日は練習だから href=\"#\" で大丈夫。まず形を覚えよう」",
+      "voiceText": "「今日は練習だから href=\"#\" で大丈夫。まず形を覚えよう」",
+      "speakerId": 11
+    },
+    "884934b0fc1e12eeb1977d20d92a607360233521": {
+      "key": "884934b0fc1e12eeb1977d20d92a607360233521",
+      "text": "「くわしく見る、ってあったら押したくなるね」",
+      "voiceText": "「くわしく見る、ってあったら押したくなるね」",
+      "speakerId": 54
+    },
+    "e47c2a6fc419b78046677c28bb6171b4db407775": {
+      "key": "e47c2a6fc419b78046677c28bb6171b4db407775",
+      "text": "「aタグの中にhref属性を書く。属性はタグの名前のあとに足すんだ」",
+      "voiceText": "「aタグの中にhref属性を書く。属性はタグの名前のあとに足すんだ」",
+      "speakerId": 11
+    },
+    "5d8c1f5a0bc83a9a18ceb1434605888ea85f71fb": {
+      "key": "5d8c1f5a0bc83a9a18ceb1434605888ea85f71fb",
+      "text": "「くわしく見る、の文字が出れば近いよ」",
+      "voiceText": "「くわしく見る、の文字が出れば近いよ」",
+      "speakerId": 54
+    },
+    "68749a0d54871c8b4eeab187e3e1cefdaa82e6d3": {
+      "key": "68749a0d54871c8b4eeab187e3e1cefdaa82e6d3",
+      "text": "「リンクができた！これで案内板みたいになったね」",
+      "voiceText": "「リンクができた！これで案内板みたいになったね」",
+      "speakerId": 54
+    },
+    "e9a440f4257a05b1f58fae3fb736692a55899d95": {
+      "key": "e9a440f4257a05b1f58fae3fb736692a55899d95",
+      "text": "「hrefって、行き先を書く場所なんだ」",
+      "voiceText": "「hrefって、行き先を書く場所なんだ」",
+      "speakerId": 2
+    },
+    "8a2f1398e18ebcdf01d8a707c9b53d4c8ba7bc1e": {
+      "key": "8a2f1398e18ebcdf01d8a707c9b53d4c8ba7bc1e",
+      "text": "「そう。次はCSSで、ページ全体をカードみたいに整えよう」",
+      "voiceText": "「そう。次はCSSで、ページ全体をカードみたいに整えよう」",
+      "speakerId": 11
+    },
+    "f55f5c2581b0440dca821c2c78b3da687942b759": {
+      "key": "f55f5c2581b0440dca821c2c78b3da687942b759",
+      "text": "「サイトは中身だけでも読める。でも、余白や背景があると、ぐっと見やすくなる」",
+      "voiceText": "「サイトは中身だけでも読める。でも、余白や背景があると、ぐっと見やすくなる」",
+      "speakerId": 11
+    },
+    "d3bd7031db25bfa2bcb710b63d738b0e287b57d2": {
+      "key": "d3bd7031db25bfa2bcb710b63d738b0e287b57d2",
+      "text": "「mainにprofile-cardというclassをつけてある。CSSでは .profile-card で選べるよ」",
+      "voiceText": "「mainにprofile-cardというclassをつけてある。CSSでは .profile-card で選べるよ」",
+      "speakerId": 11
+    },
+    "2d149b7bbbd1c7f26625322053c0cfd0f01751c9": {
+      "key": "2d149b7bbbd1c7f26625322053c0cfd0f01751c9",
+      "text": "「カードっぽくしたら、おばちゃんにも見せやすそう」",
+      "voiceText": "「カードっぽくしたら、おばちゃんにも見せやすそう」",
+      "speakerId": 54
+    },
+    "a774b0597d0dfbe5679947f02da3ccabc0591eeb": {
+      "key": "a774b0597d0dfbe5679947f02da3ccabc0591eeb",
+      "text": "「.profile-cardのかっこの中に、見た目のルールを足していこう」",
+      "voiceText": "「.profile-cardのかっこの中に、見た目のルールを足していこう」",
+      "speakerId": 11
+    },
+    "4f193806418cc86037e1799920a54c4834c95c2f": {
+      "key": "4f193806418cc86037e1799920a54c4834c95c2f",
+      "text": "「背景色、余白、丸み。三つそろうとカードっぽくなるよ」",
+      "voiceText": "「背景色、余白、丸み。三つそろうとカードっぽくなるよ」",
+      "speakerId": 54
+    },
+    "5222a4d097bdbab53d1f80f2cfdfe56571a388ca": {
+      "key": "5222a4d097bdbab53d1f80f2cfdfe56571a388ca",
+      "text": "「わ、カードみたい！これなら見やすいね」",
+      "voiceText": "「わ、カードみたい！これなら見やすいね」",
+      "speakerId": 54
+    },
+    "7d8fb0ffdf5a221f6913529c8d921d5e302737dd": {
+      "key": "7d8fb0ffdf5a221f6913529c8d921d5e302737dd",
+      "text": "「同じ文章でも、余白があると読みやすい……」",
+      "voiceText": "「同じ文章でも、余白があると読みやすい……」",
+      "speakerId": 2
+    },
+    "ab063a329378e65b7cc3f50f9dfbd0f5c64fbddd": {
+      "key": "ab063a329378e65b7cc3f50f9dfbd0f5c64fbddd",
+      "text": "「最後はJavaScript。ボタンを押したら、ページの文字を変えてみよう」",
+      "voiceText": "「最後はJavaScript。ボタンを押したら、ページの文字を変えてみよう」",
+      "speakerId": 11
+    },
+    "f2558a84cc42fac6a6eaf414b07e40be20cfbdbd": {
+      "key": "f2558a84cc42fac6a6eaf414b07e40be20cfbdbd",
+      "text": "「JavaScriptでは、querySelectorで部品を探して、addEventListenerでクリックを待てる」",
+      "voiceText": "「JavaScriptでは、querySelectorで部品を探して、addEventListenerでクリックを待てる」",
+      "speakerId": 11
+    },
+    "ec57ddff36892eb51420876c597460c4d9ac3072": {
+      "key": "ec57ddff36892eb51420876c597460c4d9ac3072",
+      "text": "「クリックされたら、textContentで文字を書きかえる。まずこれを試してみ」",
+      "voiceText": "「クリックされたら、textContentで文字を書きかえる。まずこれを試してみ」",
+      "speakerId": 11
+    },
+    "0c9009f138cb68e459fc236c03a833ab5bde3999": {
+      "key": "0c9009f138cb68e459fc236c03a833ab5bde3999",
+      "text": "「押したらページが反応する。いよいよ動くサイトだね」",
+      "voiceText": "「押したらページが反応する。いよいよ動くサイトだね」",
+      "speakerId": 54
+    },
+    "8d4262a39796044499cdc274e322f512378ba81e": {
+      "key": "8d4262a39796044499cdc274e322f512378ba81e",
+      "text": "「デバッグも根気だよ。idの名前と引用符をひとつずつ見てみよう」",
+      "voiceText": "「デバッグも根気だよ。idの名前と引用符をひとつずつ見てみよう」",
+      "speakerId": 11
+    },
+    "42696102c1af9921b27382533b823903335a0745": {
+      "key": "42696102c1af9921b27382533b823903335a0745",
+      "text": "「ケン、ボタンを押して『ようこそ』が出れば成功だよ」",
+      "voiceText": "「ケン、ボタンを押して『ようこそ』が出れば成功だよ」",
+      "speakerId": 54
+    },
+    "0dee13a608655d4c8acaff25879269664c2875ad": {
+      "key": "0dee13a608655d4c8acaff25879269664c2875ad",
+      "text": "「押したら変わった！ちゃんと反応してる！」",
+      "voiceText": "「押したら変わった！ちゃんと反応してる！」",
+      "speakerId": 54
+    },
+    "e6c634f5b9b41f22806a010a41f9234a54f4ad8a": {
+      "key": "e6c634f5b9b41f22806a010a41f9234a54f4ad8a",
+      "text": "「HTMLで置いて、CSSで整えて、JavaScriptで動かす……本当につながった」",
+      "voiceText": "「HTMLで置いて、CSSで整えて、JavaScriptで動かす……本当につながった」",
+      "speakerId": 2
+    },
+    "d0235202d0cc6809ab5f64ac2abf6c294df55398": {
+      "key": "d0235202d0cc6809ab5f64ac2abf6c294df55398",
+      "text": "「いいね。これなら、おばちゃんにも『サイトを作ると何ができるか』を見せられるよ」",
+      "voiceText": "「いいね。これなら、おばちゃんにも『サイトを作ると何ができるか』を見せられるよ」",
+      "speakerId": 11
+    },
+    "0e5f058b6ae0e2aed686497c7f5d2f406e768167": {
+      "key": "0e5f058b6ae0e2aed686497c7f5d2f406e768167",
+      "text": "「今日はJavaScriptをもっと自由に使えるようにしよう。変数と関数のパーツを覚えたら、ゲームが作れるよ」",
+      "voiceText": "「今日はJavaScriptをもっと自由に使えるようにしよう。変数と関数のパーツを覚えたら、ゲームが作れるよ」",
+      "speakerId": 11
+    },
+    "8e1541f500db9b346cf2d2f721908d93efd5e220": {
+      "key": "8e1541f500db9b346cf2d2f721908d93efd5e220",
+      "text": "「ゲーム？ ケン、やろうよ」",
+      "voiceText": "「ゲーム？ ケン、やろうよ」",
+      "speakerId": 54
+    },
+    "78940371bb5af87cf4a899e2882e24a267ede362": {
+      "key": "78940371bb5af87cf4a899e2882e24a267ede362",
+      "text": "「（ゲームか……どんな仕組みで動くんだろう）」",
+      "voiceText": "「（ゲームか……どんな仕組みで動くんだろう）」",
+      "speakerId": 2
+    },
+    "b34a9333cc06522aeda0b33d132378184e301575": {
+      "key": "b34a9333cc06522aeda0b33d132378184e301575",
+      "text": "「まず変数だ。エディタで解説を確認しながら試してみよう」",
+      "voiceText": "「まず変数だ。エディタで解説を確認しながら試してみよう」",
+      "speakerId": 11
+    },
+    "3fdaa3105203c8723d414770596e4a76e145c173": {
+      "key": "3fdaa3105203c8723d414770596e4a76e145c173",
+      "text": "「（変数が箱で、++ で中身が増えるんだ……）」",
+      "voiceText": "「（変数が箱で、++ で中身が増えるんだ……）」",
+      "speakerId": 2
+    },
+    "c461d42568eb02f8e8b2f62ea9ba13da2b3e2907": {
+      "key": "c461d42568eb02f8e8b2f62ea9ba13da2b3e2907",
+      "text": "「let count = 0; から始めて、count++; で増やして、console.log(count); だよ。もう一回」",
+      "voiceText": "「let count = 0; から始めて、count++; で増やして、console.log(count); だよ。もう一回」",
+      "speakerId": 11
+    },
+    "06d235fc8cf82b6095db6aac69952870c4a808bd": {
+      "key": "06d235fc8cf82b6095db6aac69952870c4a808bd",
+      "text": "「できるよ、ケン」",
+      "voiceText": "「できるよ、ケン」",
+      "speakerId": 54
+    },
+    "814fed4a017ca84d479b2ec53f276f90ab745e65": {
+      "key": "814fed4a017ca84d479b2ec53f276f90ab745e65",
+      "text": "「できた。変数で数える感覚がつかめたね。次は関数だ」",
+      "voiceText": "「できた。変数で数える感覚がつかめたね。次は関数だ」",
+      "speakerId": 11
+    },
+    "34da4257d64799cb0c89563447c8efba74ec1f3e": {
+      "key": "34da4257d64799cb0c89563447c8efba74ec1f3e",
+      "text": "「（++ 一つで変わる。シンプルだ）」",
+      "voiceText": "「（++ 一つで変わる。シンプルだ）」",
+      "speakerId": 2
+    },
+    "7c3ef559b0b9246515f59c839655249c804ddeeb": {
+      "key": "7c3ef559b0b9246515f59c839655249c804ddeeb",
+      "text": "「次は関数だ。処理に名前をつけて使い回せるようにする。エディタで解説を見ながら進もう」",
+      "voiceText": "「次は関数だ。処理に名前をつけて使い回せるようにする。エディタで解説を見ながら進もう」",
+      "speakerId": 11
+    },
+    "8a39c78440bded964a71b0e24e5f164563a67c65": {
+      "key": "8a39c78440bded964a71b0e24e5f164563a67c65",
+      "text": "「名前をつけると何度でも呼び出せる。便利だね」",
+      "voiceText": "「名前をつけると何度でも呼び出せる。便利だね」",
+      "speakerId": 54
+    },
+    "0d518e8aac83a269c9b5a56f74a4e7fff35975e1": {
+      "key": "0d518e8aac83a269c9b5a56f74a4e7fff35975e1",
+      "text": "「function double(n) { return n * 2; } を書いて、console.log(double(5)); を確認してみ」",
+      "voiceText": "「function double(n) { return n * 2; } を書いて、console.log(double(5)); を確認してみ」",
+      "speakerId": 11
+    },
+    "ebfe72954ac2e8b64847c3dab7881812421f18f5": {
+      "key": "ebfe72954ac2e8b64847c3dab7881812421f18f5",
+      "text": "「いい。関数で処理をまとめる感覚がつかめたね。次は if だ」",
+      "voiceText": "「いい。関数で処理をまとめる感覚がつかめたね。次は if だ」",
+      "speakerId": 11
+    },
+    "12e81e5ac441fee5744dd195b2e3090a42d76eb4": {
+      "key": "12e81e5ac441fee5744dd195b2e3090a42d76eb4",
+      "text": "「（処理に名前をつける。それで何度でも使える）」",
+      "voiceText": "「（処理に名前をつける。それで何度でも使える）」",
+      "speakerId": 2
+    },
+    "009e7ed199387358e061707b6c52f5305f1e654f": {
+      "key": "009e7ed199387358e061707b6c52f5305f1e654f",
+      "text": "「if で条件によって動きを変える。エディタで解説を確認しながら進もう」",
+      "voiceText": "「if で条件によって動きを変える。エディタで解説を確認しながら進もう」",
+      "speakerId": 11
+    },
+    "119e73c5b5acc55c9b12b184f3864eaf5843220c": {
+      "key": "119e73c5b5acc55c9b12b184f3864eaf5843220c",
+      "text": "「（条件で道が分かれる。これが判断の基本か）」",
+      "voiceText": "「（条件で道が分かれる。これが判断の基本か）」",
+      "speakerId": 2
+    },
+    "0bce9a7da635f1b133023214f686c207a3d2b2da": {
+      "key": "0bce9a7da635f1b133023214f686c207a3d2b2da",
+      "text": "「if (score >= 5) の中に console.log('すごい！'); を書いて、else の中に 'もう一回！' だよ」",
+      "voiceText": "「if (score >= 5) の中に console.log('すごい！'); を書いて、else の中に 'もう一回！' だよ」",
+      "speakerId": 11
+    },
+    "138d077e2eac6725fd8c6da6916d50a8fd712a85": {
+      "key": "138d077e2eac6725fd8c6da6916d50a8fd712a85",
+      "text": "「いいね。次は複数のデータをまとめて扱う、配列だ」",
+      "voiceText": "「いいね。次は複数のデータをまとめて扱う、配列だ」",
+      "speakerId": 11
+    },
+    "6908ab7cf8bc31d5f01618d4a197bf682434dc90": {
+      "key": "6908ab7cf8bc31d5f01618d4a197bf682434dc90",
+      "text": "「配列は複数の値をまとめる箱だ。エディタで解説を見ながら試してみよう」",
+      "voiceText": "「配列は複数の値をまとめる箱だ。エディタで解説を見ながら試してみよう」",
+      "speakerId": 11
+    },
+    "87491c76e4f061b10af71a7906ac0a08092764b7": {
+      "key": "87491c76e4f061b10af71a7906ac0a08092764b7",
+      "text": "「何回やったか記録できるんだね」",
+      "voiceText": "「何回やったか記録できるんだね」",
+      "speakerId": 54
+    },
+    "22e6ef4c71e6d2f07afb55abac7ed21f5396823e": {
+      "key": "22e6ef4c71e6d2f07afb55abac7ed21f5396823e",
+      "text": "「history.push(値); を3回書いてから、console.log(history.length); で確認してみ」",
+      "voiceText": "「history.push(値); を3回書いてから、console.log(history.length); で確認してみ」",
+      "speakerId": 11
+    },
+    "7d95561de61fdbe3cc0af9f5199c7152d9af7db7": {
+      "key": "7d95561de61fdbe3cc0af9f5199c7152d9af7db7",
+      "text": "「配列で記録できた。残りはタイマーだ。時間を測れるようになったら、ゲームが作れる」",
+      "voiceText": "「配列で記録できた。残りはタイマーだ。時間を測れるようになったら、ゲームが作れる」",
+      "speakerId": 11
+    },
+    "ed4f4801fa941e4b8727cf41e91e197c477e61dc": {
+      "key": "ed4f4801fa941e4b8727cf41e91e197c477e61dc",
+      "text": "「（変数、関数、if、配列……あとタイマー。全部つながると、ゲームになるのか）」",
+      "voiceText": "「（変数、関数、if、配列……あとタイマー。全部つながると、ゲームになるのか）」",
+      "speakerId": 2
+    },
+    "0a2cbaf6a09778e8c135d02e4cf76c9163ee81f2": {
+      "key": "0a2cbaf6a09778e8c135d02e4cf76c9163ee81f2",
+      "text": "「setTimeout で時間を測る。エディタで解説を見ながら進もう」",
+      "voiceText": "「setTimeout で時間を測る。エディタで解説を見ながら進もう」",
+      "speakerId": 11
+    },
+    "3bee8a9120e6dc55ff0a683bf8983d4cf73ecfb1": {
+      "key": "3bee8a9120e6dc55ff0a683bf8983d4cf73ecfb1",
+      "text": "「時間を測れる。ゲームっぽくなってきた」",
+      "voiceText": "「時間を測れる。ゲームっぽくなってきた」",
+      "speakerId": 54
+    },
+    "ee6dd1f19ff4db1a2c2c4b2fe884109ef5d0d84e": {
+      "key": "ee6dd1f19ff4db1a2c2c4b2fe884109ef5d0d84e",
+      "text": "「addEventListener の中に setTimeout(() => { msg.textContent = '終了！'; }, 3000); を書いて確認してみ」",
+      "voiceText": "「addEventListener の中に setTimeout(() => { msg.textContent = '終了！'; }, 3000); を書いて確認してみ」",
+      "speakerId": 11
+    },
+    "2e7183b6e31156eee699562f7f94fd81c3665c80": {
+      "key": "2e7183b6e31156eee699562f7f94fd81c3665c80",
+      "text": "「よし。変数、関数、if、配列、タイマーと揃った。全部つなげよう」",
+      "voiceText": "「よし。変数、関数、if、配列、タイマーと揃った。全部つなげよう」",
+      "speakerId": 11
+    },
+    "2da3795ef74b1474b36cccf8d9b2f08e2e5a6739": {
+      "key": "2da3795ef74b1474b36cccf8d9b2f08e2e5a6739",
+      "text": "「これ全部つなげたら、本物のゲームになるんじゃない」",
+      "voiceText": "「これ全部つなげたら、本物のゲームになるんじゃない」",
+      "speakerId": 54
+    },
+    "0cbbb587c2b6484f24950bf718769a40d0fee83c": {
+      "key": "0cbbb587c2b6484f24950bf718769a40d0fee83c",
+      "text": "「（変数で数えて、タイマーで終わらせて……順番はわかる）」",
+      "voiceText": "「（変数で数えて、タイマーで終わらせて……順番はわかる）」",
+      "speakerId": 2
+    },
+    "e658eccb8a84a441457bb095ee9d99db2cb32288": {
+      "key": "e658eccb8a84a441457bb095ee9d99db2cb32288",
+      "text": "「「スタート」を押すと10秒カウントダウン。「クリック！」を押すたびスコアが +1。10秒後に結果を表示するゲームだ」",
+      "voiceText": "「「スタート」を押すと10秒カウントダウン。「クリック！」を押すたびスコアが +1。10秒後に結果を表示するゲームだ」",
+      "speakerId": 11
+    },
+    "9bc340e7d68738de3105a4a869f97b861961b571": {
+      "key": "9bc340e7d68738de3105a4a869f97b861961b571",
+      "text": "「まずこれを試してみ。スタートボタンから動かして確認する」",
+      "voiceText": "「まずこれを試してみ。スタートボタンから動かして確認する」",
+      "speakerId": 11
+    },
+    "8614dc9171da4a232724704a67ba4b9484ba3086": {
+      "key": "8614dc9171da4a232724704a67ba4b9484ba3086",
+      "text": "「clickBtn の中で score++ と scoreEl.textContent = score; から始めてみ。タイマーはその後だ」",
+      "voiceText": "「clickBtn の中で score++ と scoreEl.textContent = score; から始めてみ。タイマーはその後だ」",
+      "speakerId": 11
+    },
+    "defb2e540cd35828a12fda0d1aa89b88b60cf7eb": {
+      "key": "defb2e540cd35828a12fda0d1aa89b88b60cf7eb",
+      "text": "「デバッグも根気だよ」",
+      "voiceText": "「デバッグも根気だよ」",
+      "speakerId": 11
+    },
+    "cad714c7f646cf109e7089c9402d2e2a982ff1ec": {
+      "key": "cad714c7f646cf109e7089c9402d2e2a982ff1ec",
+      "text": "「やった！ ケンが作ったゲームで遊べる！」",
+      "voiceText": "「やった！ ケンが作ったゲームで遊べる！」",
+      "speakerId": 54
+    },
+    "9afb05097294f0a9677b8387d239e4f743814051": {
+      "key": "9afb05097294f0a9677b8387d239e4f743814051",
+      "text": "「（自分のコードで、人が楽しんでる……）」",
+      "voiceText": "「（自分のコードで、人が楽しんでる……）」",
+      "speakerId": 2
+    },
+    "cd3c8ffd173d62455792ce9058e9afaec4f3b24a": {
+      "key": "cd3c8ffd173d62455792ce9058e9afaec4f3b24a",
+      "text": "「プログラムは道具だ。デバッグも根気だよ」",
+      "voiceText": "「プログラムは道具だ。デバッグも根気だよ」",
+      "speakerId": 11
+    }
+  }
+}

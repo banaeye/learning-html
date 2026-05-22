@@ -8,9 +8,11 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
+    "gen:voice": "novel-gen-voice",
     "refresh:engine-packages": "cd ../novel && npm run build:packages && npm pack -w @novel-engine/core -w @novel-engine/hub -w @novel-engine/maze-rpg -w @novel-engine/runner-action -w @novel-engine/memory-game -w @novel-engine/flash-calc -w @novel-engine/spot-difference -w @novel-engine/timing-game -w @novel-engine/code-lab --pack-destination ../novel2/vendor && cd ../novel2 && npm install --no-audit --ignore-scripts --legacy-peer-deps --omit=optional --prefer-offline ./vendor/novel-engine-core-0.1.0.tgz ./vendor/novel-engine-hub-0.1.0.tgz ./vendor/novel-engine-maze-rpg-0.1.0.tgz ./vendor/novel-engine-runner-action-0.1.0.tgz ./vendor/novel-engine-memory-game-0.1.0.tgz ./vendor/novel-engine-flash-calc-0.1.0.tgz ./vendor/novel-engine-spot-difference-0.1.0.tgz ./vendor/novel-engine-timing-game-0.1.0.tgz ./vendor/novel-engine-code-lab-0.1.0.tgz zustand js-yaml && npm install --no-audit --ignore-scripts --legacy-peer-deps --prefer-offline @rolldown/binding-linux-x64-gnu@1.0.1 lightningcss-linux-x64-gnu@1.32.0"
   },
   "dependencies": {
+    "@novel-engine/cli": "file:vendor/novel-engine-cli-0.1.0.tgz",
     "@novel-engine/code-lab": "file:vendor/novel-engine-code-lab-0.1.0.tgz",
     "@novel-engine/core": "file:vendor/novel-engine-core-0.1.0.tgz",
     "@novel-engine/flash-calc": "file:vendor/novel-engine-flash-calc-0.1.0.tgz",

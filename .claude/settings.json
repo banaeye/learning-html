@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /mnt/c/Users/banan/Works/novel/packages/ 2>/dev/null | grep -v node_modules)",
+      "Read(//mnt/c/Users/banan/Works/novel/packages/**)",
+      "Bash(find /mnt/c/Users/banan/Works/novel/packages/core/src -type f -name \"*.ts\" -o -name \"*.js\" | head -20)",
+      "Read(//mnt/c/Users/banan/Works/novel/packages/core/src/**)",
+      "Bash(cd /mnt/c/Users/banan/Works/novel && npm run build -w @novel-engine/code-lab 2>&1 | tail -20)",
+      "Read(//mnt/c/Users/banan/Works/novel/**)",
+      "Bash(rm -rf node_modules/@novel-engine/code-lab node_modules/.vite/deps/@novel-engine_code-lab*)",
+      "Bash(npm install *)",
+      "Bash(grep -E \"\\\\.tsx?$\")",
+      "Bash(npm pack *)",
+      "Read(//usr/bin/**)",
+      "Bash(apt list *)",
+      "Read(//usr/**)",
+      "Bash(sudo apt-get install -y python3-pip)",
+      "Bash(python3 -m pip install Pillow)",
+      "Bash(node -e \"try{require\\('sharp'\\);console.log\\('sharp ok'\\)}catch\\(e\\){console.log\\('no sharp'\\)}\")",
+      "Bash(node -e \"try{require\\('jimp'\\);console.log\\('jimp ok'\\)}catch\\(e\\){console.log\\('no jimp'\\)}\")",
+      "Bash(node -e \"require\\('@resvg/resvg-js'\\)\")",
+      "Bash(rm -rf node_modules/@novel-engine/code-lab node_modules/.vite/deps/@novel-engine_code-lab* && npm install --no-audit --ignore-scripts --legacy-peer-deps --omit=optional --prefer-offline ./vendor/novel-engine-code-lab-0.1.0.tgz 2>&1 | tail -5)",
+      "Bash(node -e \"const r = require\\('module'\\).createRequire\\(import.meta.url ?? '/mnt/c/Users/banan/Works/novel2/'\\); console.log\\(r\\('ffmpeg-static'\\)\\)\")",
+      "Bash(node --input-type=module -e \"import { createRequire } from 'module'; const r = createRequire\\('/mnt/c/Users/banan/Works/novel2/package.json'\\); console.log\\(r\\('ffmpeg-static'\\)\\);\")",
+      "Bash(node node_modules/ffmpeg-static/install.js)"
+    ],
+    "additionalDirectories": [
+      "/mnt/c/Users/banan/Works/novel/packages/code-lab/src",
+      "/mnt/c/Users/banan/Works/novel2/node_modules/.vite/deps",
+      "/mnt/c/Users/banan/Works/novel"
+    ]
+  }
+}

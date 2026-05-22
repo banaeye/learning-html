@@ -131,21 +131,9 @@ scenes:
         position: right
         expression: normal
     messages:
-      - text: "「HTMLはタグで書くんだ。たとえば見出しなら h1、文章なら p、ボタンなら button」"
+      - text: "「HTMLはタグで書くんだ。エディタが開いたら、最初に解説が流れるから見てみて」"
         voice_character_id: char_mentor
-        focus_overlay_image: cg/html_tags.svg
-      - text: "「タグは、始まりと終わりで中身をはさむことが多い。<button>開始</button> みたいにね」"
-        voice_character_id: char_mentor
-        focus_overlay_image: cg/html_tags.svg
-      - text: "「headにあるlinkはCSSへ、scriptはJavaScriptへつながる目印だよ。今回はbodyの中だけを直してみよう」"
-        voice_character_id: char_mentor
-        focus_overlay_image: cg/html_tags.svg
-      - text: "「まずこれを試してみ。今ある見出しの下に、buttonタグを一つ足す」"
-        voice_character_id: char_mentor
-        focus_overlay_image: cg/html_tags.svg
-      - text: "「ケン、ボタンがPreviewに出れば成功だよ」"
-        voice_character_id: char_yui
-      - text: "「うん……やってみる」"
+      - text: "「うん、やってみる」"
         voice_character_id: char_hero
     next_engine:
       id: code_lab
@@ -184,17 +172,27 @@ scenes:
             label: "HTMLに<button>を書いた"
         hints:
           - speaker: mentor
-            text: "まずこれを試してみ。<button>開始</button> だね。"
+            text: "HTMLはタグで書くんだ。たとえば見出しなら h1、文章なら p、ボタンなら button。"
+            focus:
+              file: html
+              line: 10
+          - speaker: mentor
+            text: "タグは、始まりと終わりで中身をはさむことが多い。<button>開始</button> みたいにね。"
+            focus:
+              file: html
+              line: 12
+          - speaker: mentor
+            text: "headにあるlinkはCSSへ、scriptはJSへつながる目印だよ。今回はbodyの中だけを直せばいい。"
+            focus:
+              file: html
+              line: 5
+          - speaker: mentor
+            text: "まずこれを試してみ。h1やpの下に <button>開始</button> を一行足すだけ。"
             focus:
               file: html
               line: 12
           - speaker: yui
-            text: "ケン、h1やpの下に書くと見つけやすいよ。"
-            focus:
-              file: html
-              line: 12
-          - speaker: ken
-            text: "（タグで囲むと、画面の部品になるんだ……）"
+            text: "ケン、Previewにボタンが出れば成功だよ。"
             focus:
               file: html
               line: 12
@@ -281,19 +279,11 @@ scenes:
         position: right
         expression: normal
     messages:
-      - text: "「CSSは、どの部品を変えるかを選んでから、見た目のルールを書く」"
-        voice_character_id: char_mentor
-        focus_overlay_image: cg/css_style.svg
-      - text: "「button { background-color: tomato; } なら、buttonの背景色をtomatoにする、という意味だよ」"
+      - text: "「CSSは見た目のルールを書くところだ。エディタで解説を見ながら試してみて」"
         voice_character_id: char_mentor
         focus_overlay_image: cg/css_style.svg
       - text: "「色が変わると、自分で作った感じがするね」"
         voice_character_id: char_yui
-      - text: "「（見た目の指示はCSSに書く……）」"
-        voice_character_id: char_hero
-      - text: "「まずこれを試してみ。さっきのボタンに色と少し丸みを足そう」"
-        voice_character_id: char_mentor
-        focus_overlay_image: cg/css_style.svg
     next_engine:
       id: code_lab
       config:
@@ -336,17 +326,22 @@ scenes:
             label: "丸みを8pxにした"
         hints:
           - speaker: mentor
-            text: "まずこれを試してみ。buttonの中に background-color: tomato; を足す。"
+            text: "CSSは「どの部品を変えるかを選んでから、見た目のルールを書く」んだ。"
             focus:
               file: css
-              line: 3
+              line: 2
           - speaker: mentor
-            text: "丸みは border-radius: 8px; だよ。"
+            text: "button { background-color: tomato; } なら、buttonの背景色をtomatoにする、という意味だよ。"
+            focus:
+              file: css
+              line: 2
+          - speaker: mentor
+            text: "まずこれを試してみ。buttonの中に background-color: tomato; と border-radius: 8px; を足す。"
             focus:
               file: css
               line: 3
           - speaker: yui
-            text: "ケン、セミコロンも忘れないでね。"
+            text: "ケン、各プロパティの末尾にセミコロンを忘れないでね。"
             focus:
               file: css
               line: 3
@@ -433,19 +428,11 @@ scenes:
         position: right
         expression: normal
     messages:
-      - text: "「JavaScriptは、ページに動きや判断を足す言葉だよ」"
+      - text: "「JavaScriptはページに動きを足す言葉だ。エディタで解説を見ながら試してみよう」"
         voice_character_id: char_mentor
         focus_overlay_image: cg/js_console.svg
-      - text: "「本格的にボタンを動かす前に、まずconsole.logを使おう。プログラムが通ったか確認できる」"
-        voice_character_id: char_mentor
-        focus_overlay_image: cg/js_console.svg
-      - text: "「デバッグの最初の道具だね」"
-        voice_character_id: char_yui
-      - text: "「console.log……エラーを探すときにも使うやつだ」"
+      - text: "「console.log……エラーを探すときにも使うんだ」"
         voice_character_id: char_hero
-      - text: "「まずこれを試してみ。JavaScriptに console.log(\"準備OK\"); と書いてみよう」"
-        voice_character_id: char_mentor
-        focus_overlay_image: cg/js_console.svg
     next_engine:
       id: code_lab
       config:
@@ -484,17 +471,22 @@ scenes:
             label: "JavaScriptにconsole.logを書いた"
         hints:
           - speaker: mentor
-            text: "まずこれを試してみ。console.log(\"準備OK\"); でいいよ。"
+            text: "JavaScriptは、ページに動きや判断を足す言葉だよ。今回はまず console.log を使おう。"
+            focus:
+              file: js
+              line: 1
+          - speaker: mentor
+            text: "console.log は、プログラムが通ったか確認できる道具だ。デバッグの最初の一歩だね。"
+            focus:
+              file: js
+              line: 2
+          - speaker: mentor
+            text: "まずこれを試してみ。console.log(\"準備OK\"); と書くだけでいい。"
             focus:
               file: js
               line: 2
           - speaker: yui
-            text: "ケン、カッコと引用符のペアを見てね。"
-            focus:
-              file: js
-              line: 2
-          - speaker: ken
-            text: "（エラーが出たら、まず文字をよく見る……）"
+            text: "ケン、カッコと引用符のペアを確認してね。Previewを更新するとConsoleに出るよ。"
             focus:
               file: js
               line: 2
@@ -657,20 +649,25 @@ scenes:
             label: "JavaScriptをリストに書いた"
         hints:
           - speaker: mentor
-            text: "まずこれを試してみ。<h2>学べること</h2> をpの下に置く。"
+            text: "h2 は h1 より少し小さな見出しだ。セクションの題名に使う。"
             focus:
               file: html
               line: 13
           - speaker: mentor
-            text: "リストは <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul> だよ。"
+            text: "ul がリストの入れ物、li が一つ一つの項目。ul の中に li を並べる。"
+            focus:
+              file: html
+              line: 13
+          - speaker: mentor
+            text: "まずこれを試してみ。<h2>学べること</h2><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul> だよ。"
             focus:
               file: html
               line: 13
           - speaker: yui
-            text: "ケン、liは項目ひとつ分だよ。三つ並べてみよう。"
+            text: "ケン、liの中身はちゃんと「JavaScript」と書いてね。チェックで見てるよ。"
             focus:
               file: html
-              line: 13
+              line: 16
         successMessage: "学べることのリストができた。ページの中身が増えた！"
       return_scene: scene_after_site_list_check
 
@@ -809,12 +806,22 @@ scenes:
             label: "リンクの文字が「くわしく見る」"
         hints:
           - speaker: mentor
-            text: "まずこれを試してみ。<a href=\"#\">くわしく見る</a> だよ。"
+            text: "a タグはリンクを作る。属性でリンク先を指定する。"
+            focus:
+              file: html
+              line: 19
+          - speaker: mentor
+            text: "href 属性にリンク先のURLを書く。今は # でいい。将来そこを本物のURLに変えればいい。"
+            focus:
+              file: html
+              line: 19
+          - speaker: mentor
+            text: "まずこれを試してみ。<a href=\"#\">くわしく見る</a> だよ。リストの後ろに足してみて。"
             focus:
               file: html
               line: 19
           - speaker: yui
-            text: "ケン、hrefはリンク先を書く属性だよ。"
+            text: "ケン、Previewで「くわしく見る」のリンクが出れば成功だよ。"
             focus:
               file: html
               line: 19
@@ -958,20 +965,25 @@ scenes:
             label: "CSSにborder-radiusを書いた"
         hints:
           - speaker: mentor
-            text: "まずこれを試してみ。.profile-card の中に background-color: lightyellow; を足す。"
+            text: "CSSでクラスを選ぶときはドット（.）をつける。.profile-card は「profile-cardというクラスの要素」を指す。"
+            focus:
+              file: css
+              line: 2
+          - speaker: mentor
+            text: "background-color で背景色、padding で内側の余白、border-radius で角丸を指定できる。"
             focus:
               file: css
               line: 3
           - speaker: mentor
-            text: "余白は padding: 20px;、丸みは border-radius: 12px; でいいよ。"
+            text: "まずこれを試してみ。.profile-card の中に background-color: lightyellow; と padding: 20px; と border-radius: 12px; を足す。"
             focus:
               file: css
               line: 3
           - speaker: yui
-            text: "ケン、classを選ぶときはドットをつけて .profile-card だよ。"
+            text: "ケン、Previewでカードが黄色い背景になって角丸になれば成功だよ。"
             focus:
               file: css
-              line: 2
+              line: 3
         successMessage: "カード風の紹介ページになった。CSSで見やすくなった！"
       return_scene: scene_after_site_card_check
 
@@ -1112,17 +1124,27 @@ scenes:
             label: "「ようこそ！CoderDojoへ」のテキストを書いた"
         hints:
           - speaker: mentor
-            text: "まずこれを試してみ。const button = document.querySelector(\"#welcomeButton\"); だよ。"
+            text: "querySelector は HTML の中から要素を探す命令。#id や .class で絞り込める。"
             focus:
               file: js
               line: 2
           - speaker: mentor
-            text: "messageも探そう。const message = document.querySelector(\"#message\");"
+            text: "addEventListener は「イベントが起きたら何かする」命令。\"click\" ならクリックを待つ。"
             focus:
               file: js
               line: 3
           - speaker: mentor
-            text: "button.addEventListener(\"click\", () => { message.textContent = \"ようこそ！CoderDojoへ\"; });"
+            text: "textContent に文字を代入すると、要素の中身が書き換わる。"
+            focus:
+              file: js
+              line: 4
+          - speaker: mentor
+            text: "まずこれを試してみ。\nconst button = document.querySelector('#welcomeButton');\nconst message = document.querySelector('#message');\nbutton.addEventListener('click', function() {\n  message.textContent = 'ようこそ！CoderDojoへ';\n});"
+            focus:
+              file: js
+              line: 2
+          - speaker: yui
+            text: "ケン、Previewでボタンを押して文字が変われば成功だよ。"
             focus:
               file: js
               line: 4
@@ -1259,13 +1281,10 @@ scenes:
         position: right
         expression: normal
     messages:
-      - text: "「まず変数だ。let で作って、++ で1ずつ増やせる」"
+      - text: "「まず変数だ。エディタで解説を確認しながら試してみよう」"
         voice_character_id: char_mentor
         focus_overlay_image: cg/js_variable.svg
-      - text: "「count++ を何回か書けば、押した回数を数えられる。ゲームのスコアはこれで作る」"
-        voice_character_id: char_mentor
-        focus_overlay_image: cg/js_variable.svg
-      - text: "「（変数が箱で、++ で中身が増えるんだ）」"
+      - text: "「（変数が箱で、++ で中身が増えるんだ……）」"
         voice_character_id: char_hero
     next_engine:
       id: code_lab
@@ -1298,10 +1317,25 @@ scenes:
             label: "count++ でカウントアップしている"
         hints:
           - speaker: mentor
+            text: "変数は、値を入れておく箱だ。let count = 0; で「countという名前の箱に0を入れる」という意味になる。"
+            focus:
+              file: js
+              line: 1
+          - speaker: mentor
+            text: "count++ は count を1増やす書き方。count = count + 1 と同じだよ。ゲームのスコアはこれで数える。"
+            focus:
+              file: js
+              line: 2
+          - speaker: mentor
             text: "まずこれを試してみ。let count = 0; と書いてから count++; そして console.log(count); だよ。"
             focus:
               file: js
               line: 1
+          - speaker: yui
+            text: "ケン、Consoleに1が出れば成功だよ。"
+            focus:
+              file: js
+              line: 3
       return_scene: scene_after_var_check
 
   - id: scene_after_var_check
@@ -1373,13 +1407,10 @@ scenes:
         position: right
         expression: normal
     messages:
-      - text: "「関数は、処理に名前をつけて使い回せるようにするものだ。return で結果を返す」"
+      - text: "「次は関数だ。処理に名前をつけて使い回せるようにする。エディタで解説を見ながら進もう」"
         voice_character_id: char_mentor
         focus_overlay_image: cg/js_function.svg
-      - text: "「double(5) と呼べば 10 が返ってくる。引数で動きを変えられる」"
-        voice_character_id: char_mentor
-        focus_overlay_image: cg/js_function.svg
-      - text: "「名前をつけると、何度でも呼び出せる。便利だね」"
+      - text: "「名前をつけると何度でも呼び出せる。便利だね」"
         voice_character_id: char_yui
     next_engine:
       id: code_lab
@@ -1416,10 +1447,25 @@ scenes:
             label: "return を使った"
         hints:
           - speaker: mentor
-            text: "まずこれを試してみ。function double(n) { return n * 2; } だよ。"
+            text: "関数は、処理に名前をつけて使い回せるようにするものだ。function 名前(引数) { ... } と書く。"
             focus:
               file: js
               line: 1
+          - speaker: mentor
+            text: "return は「結果を返す」命令。return n * 2; なら、引数の2倍が返ってくる。"
+            focus:
+              file: js
+              line: 1
+          - speaker: mentor
+            text: "まずこれを試してみ。function double(n) { return n * 2; } と書いて、console.log(double(5)); で確認。"
+            focus:
+              file: js
+              line: 1
+          - speaker: yui
+            text: "ケン、Consoleに 10 が出れば正解だよ。"
+            focus:
+              file: js
+              line: 3
       return_scene: scene_after_function_check
 
   - id: scene_after_function_check
@@ -1486,13 +1532,10 @@ scenes:
         position: right
         expression: normal
     messages:
-      - text: "「if は条件によって動きを変える。score が 5 以上なら「すごい！」、そうでなければ「もう一回！」だ」"
+      - text: "「if で条件によって動きを変える。エディタで解説を確認しながら進もう」"
         voice_character_id: char_mentor
         focus_overlay_image: cg/js_if.svg
-      - text: "「ゲームで「クリア」と「失敗」を分けるのも、これだね」"
-        voice_character_id: char_yui
-        focus_overlay_image: cg/js_if.svg
-      - text: "「（条件で道が分かれる。シンプルだけど、これが判断の基本か）」"
+      - text: "「（条件で道が分かれる。これが判断の基本か）」"
         voice_character_id: char_hero
     next_engine:
       id: code_lab
@@ -1529,10 +1572,25 @@ scenes:
             label: "if を使った"
         hints:
           - speaker: mentor
+            text: "if は条件に応じて処理を分ける。if (条件) { ... } else { ... } と書く。"
+            focus:
+              file: js
+              line: 2
+          - speaker: mentor
+            text: "score >= 5 は「scoreが5以上なら」という条件。>= は「以上」、> は「より大きい」だよ。"
+            focus:
+              file: js
+              line: 2
+          - speaker: mentor
             text: "まずこれを試してみ。if (score >= 5) { console.log('すごい！'); } else { console.log('もう一回！'); } だよ。"
             focus:
               file: js
               line: 2
+          - speaker: yui
+            text: "ケン、score = 8 だから「すごい！」が出るはず。変えて試してみてもいいよ。"
+            focus:
+              file: js
+              line: 1
       return_scene: scene_after_if_check
 
   - id: scene_after_if_check
@@ -1597,10 +1655,7 @@ scenes:
         position: right
         expression: normal
     messages:
-      - text: "「配列は、複数の値をまとめて入れる箱だ。push で後ろに追加できる」"
-        voice_character_id: char_mentor
-        focus_overlay_image: cg/js_array.svg
-      - text: "「history.length で今何個入っているかもわかる。スコアの履歴を記録するのに使えるよ」"
+      - text: "「配列は複数の値をまとめる箱だ。エディタで解説を見ながら試してみよう」"
         voice_character_id: char_mentor
         focus_overlay_image: cg/js_array.svg
       - text: "「何回やったか記録できるんだね」"
@@ -1640,10 +1695,25 @@ scenes:
             label: "push を使った"
         hints:
           - speaker: mentor
+            text: "配列は複数の値を順番に入れておく箱だ。let history = []; で空の配列を作る。"
+            focus:
+              file: js
+              line: 1
+          - speaker: mentor
+            text: "push で後ろに追加できる。history.push(3); なら 3 がhistoryの末尾に入る。"
+            focus:
+              file: js
+              line: 2
+          - speaker: mentor
             text: "まずこれを試してみ。history.push(3); history.push(7); history.push(5); そして console.log(history.length); だよ。"
             focus:
               file: js
               line: 2
+          - speaker: yui
+            text: "ケン、history.length で個数を確認できるよ。3が出れば正解。"
+            focus:
+              file: js
+              line: 4
       return_scene: scene_after_array_check
 
   - id: scene_after_array_check
@@ -1710,10 +1780,7 @@ scenes:
         position: right
         expression: normal
     messages:
-      - text: "「setTimeout は、指定した時間が経ったら処理を動かすものだ。3000 は3秒を意味する」"
-        voice_character_id: char_mentor
-        focus_overlay_image: cg/js_timer.svg
-      - text: "「ボタンを押した3秒後に「終了！」と出れば成功だ。まずこれを試してみ」"
+      - text: "「setTimeout で時間を測る。エディタで解説を見ながら進もう」"
         voice_character_id: char_mentor
         focus_overlay_image: cg/js_timer.svg
       - text: "「時間を測れる。ゲームっぽくなってきた」"
@@ -1759,7 +1826,22 @@ scenes:
             label: "3秒後に「終了！」と表示された"
         hints:
           - speaker: mentor
+            text: "setTimeout は「指定した時間が経ったら処理を動かす」ものだ。3000 は3秒（ミリ秒単位）を意味する。"
+            focus:
+              file: js
+              line: 4
+          - speaker: mentor
+            text: "() => { ... } はアロー関数。setTimeout の「何秒後にやること」の中身を書く場所だよ。"
+            focus:
+              file: js
+              line: 4
+          - speaker: mentor
             text: "まずこれを試してみ。setTimeout(() => { msg.textContent = '終了！'; }, 3000); だよ。"
+            focus:
+              file: js
+              line: 4
+          - speaker: yui
+            text: "ケン、スタートを押してから3秒待ってね。「終了！」に変われば成功だよ。"
             focus:
               file: js
               line: 4
