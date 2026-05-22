@@ -196,6 +196,12 @@ scenes:
             focus:
               file: html
               line: 12
+          - speaker: yui
+            text: "できたら、更新ボタンでプレビューを更新だよ。そのあとチェックボタンでミッション達成をチェック。ミッションがすべて緑になったらクリアだよ。"
+            highlightAreas:
+              - preview_update
+              - check_button
+              - mission_results
         successMessage: "ボタンができた。HTMLの第一歩、クリア！"
       return_scene: scene_after_html_check
 
@@ -345,6 +351,12 @@ scenes:
             focus:
               file: css
               line: 3
+          - speaker: yui
+            text: "できたら、更新ボタンでプレビューを更新だよ。そのあとチェックボタンでミッション達成をチェック。ミッションがすべて緑になったらクリアだよ。"
+            highlightAreas:
+              - preview_update
+              - check_button
+              - mission_results
         successMessage: "ボタンの見た目が変わった。CSSの第一歩、クリア！"
       return_scene: scene_after_css_check
 
@@ -490,6 +502,12 @@ scenes:
             focus:
               file: js
               line: 2
+          - speaker: yui
+            text: "できたら、更新ボタンでプレビューを更新だよ。そのあとチェックボタンでミッション達成をチェック。ミッションがすべて緑になったらクリアだよ。"
+            highlightAreas:
+              - preview_update
+              - check_button
+              - mission_results
         successMessage: "consoleに出力できた。JavaScriptの第一歩、クリア！"
       return_scene: scene_after_js_check
 
@@ -668,6 +686,12 @@ scenes:
             focus:
               file: html
               line: 16
+          - speaker: yui
+            text: "できたら、更新ボタンでプレビューを更新だよ。そのあとチェックボタンでミッション達成をチェック。ミッションがすべて緑になったらクリアだよ。"
+            highlightAreas:
+              - preview_update
+              - check_button
+              - mission_results
         successMessage: "学べることのリストができた。ページの中身が増えた！"
       return_scene: scene_after_site_list_check
 
@@ -825,6 +849,12 @@ scenes:
             focus:
               file: html
               line: 19
+          - speaker: yui
+            text: "できたら、更新ボタンでプレビューを更新だよ。そのあとチェックボタンでミッション達成をチェック。ミッションがすべて緑になったらクリアだよ。"
+            highlightAreas:
+              - preview_update
+              - check_button
+              - mission_results
         successMessage: "リンクができた。ページから案内できるようになった！"
       return_scene: scene_after_site_link_check
 
@@ -984,6 +1014,12 @@ scenes:
             focus:
               file: css
               line: 3
+          - speaker: yui
+            text: "できたら、更新ボタンでプレビューを更新だよ。そのあとチェックボタンでミッション達成をチェック。ミッションがすべて緑になったらクリアだよ。"
+            highlightAreas:
+              - preview_update
+              - check_button
+              - mission_results
         successMessage: "カード風の紹介ページになった。CSSで見やすくなった！"
       return_scene: scene_after_site_card_check
 
@@ -1148,6 +1184,12 @@ scenes:
             focus:
               file: js
               line: 4
+          - speaker: yui
+            text: "できたら、更新ボタンでプレビューを更新だよ。そのあとチェックボタンでミッション達成をチェック。ミッションがすべて緑になったらクリアだよ。"
+            highlightAreas:
+              - preview_update
+              - check_button
+              - mission_results
         successMessage: "ボタンで文字が変わった。動く紹介サイトの完成！"
       return_scene: scene_after_site_click_check
 
@@ -1336,6 +1378,12 @@ scenes:
             focus:
               file: js
               line: 3
+          - speaker: yui
+            text: "できたら、更新ボタンでプレビューを更新だよ。そのあとチェックボタンでミッション達成をチェック。ミッションがすべて緑になったらクリアだよ。"
+            highlightAreas:
+              - preview_update
+              - check_button
+              - mission_results
       return_scene: scene_after_var_check
 
   - id: scene_after_var_check
@@ -1466,6 +1514,12 @@ scenes:
             focus:
               file: js
               line: 3
+          - speaker: yui
+            text: "できたら、更新ボタンでプレビューを更新だよ。そのあとチェックボタンでミッション達成をチェック。ミッションがすべて緑になったらクリアだよ。"
+            highlightAreas:
+              - preview_update
+              - check_button
+              - mission_results
       return_scene: scene_after_function_check
 
   - id: scene_after_function_check
@@ -1591,6 +1645,12 @@ scenes:
             focus:
               file: js
               line: 1
+          - speaker: yui
+            text: "できたら、更新ボタンでプレビューを更新だよ。そのあとチェックボタンでミッション達成をチェック。ミッションがすべて緑になったらクリアだよ。"
+            highlightAreas:
+              - preview_update
+              - check_button
+              - mission_results
       return_scene: scene_after_if_check
 
   - id: scene_after_if_check
@@ -1714,6 +1774,12 @@ scenes:
             focus:
               file: js
               line: 4
+          - speaker: yui
+            text: "できたら、更新ボタンでプレビューを更新だよ。そのあとチェックボタンでミッション達成をチェック。ミッションがすべて緑になったらクリアだよ。"
+            highlightAreas:
+              - preview_update
+              - check_button
+              - mission_results
       return_scene: scene_after_array_check
 
   - id: scene_after_array_check
@@ -1845,6 +1911,12 @@ scenes:
             focus:
               file: js
               line: 4
+          - speaker: yui
+            text: "できたら、更新ボタンでプレビューを更新だよ。そのあとチェックボタンでミッション達成をチェック。ミッションがすべて緑になったらクリアだよ。"
+            highlightAreas:
+              - preview_update
+              - check_button
+              - mission_results
       return_scene: scene_after_timer_check
 
   - id: scene_after_timer_check
@@ -2002,6 +2074,12 @@ scenes:
               line: 19
           - speaker: yui
             text: "できそう？ まず clickBtn のほうから書いてみたら？"
+          - speaker: yui
+            text: "できたら、更新ボタンでプレビューを更新だよ。そのあとチェックボタンでミッション達成をチェック。ミッションがすべて緑になったらクリアだよ。"
+            highlightAreas:
+              - preview_update
+              - check_button
+              - mission_results
       return_scene: scene_after_game_check
 
   - id: scene_after_game_check
